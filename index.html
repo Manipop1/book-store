@@ -1,0 +1,1447 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Book Store — የኢትዮጵያ የPDF መጽሐፍት ገበያ። መጽሐፍ ይግዙ፣ ደራሲዎችን ይከተሉ፣ የራስዎን መጽሐፍ ይሽጡ።">
+<title>Book Store — የኢትዮጵያ የዲጂታል መጽሐፍት ገበያ</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Noto+Sans+Ethiopic:wght@400;500;600;700;800&family=Noto+Serif+Ethiopic:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FAFAF7;--soft:#F3F1EA;--soft2:#ECE9DF;--ink:#0F1419;--ink2:#38414A;--mut:#6B7480;--line:#E6E3DA;
+  --brand:#0B6E4F;--brand2:#08573E;--brandS:#E3F1EB;--gold:#D9981E;--goldS:#FBF1DC;--red:#C2412D;--redS:#FBE6E2;--blue:#1D9BF0;
+  --sf:#FFFFFF;--inv:#0F1419;--invtx:#fff;--dk:#0F1419;--bar:rgba(255,255,255,.92);
+  --r:14px;--sh1:0 1px 2px rgba(15,20,25,.06),0 1px 1px rgba(15,20,25,.04);--sh2:0 12px 32px -12px rgba(15,20,25,.18);
+  --f:"Manrope","Noto Sans Ethiopic",system-ui,sans-serif;--fs:"Noto Serif Ethiopic","Noto Sans Ethiopic",Georgia,serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font-family:var(--f);background:var(--bg);color:var(--ink);font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased;padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+img{display:block;max-width:100%}
+svg.i{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+/* app bar */
+.appbar{position:sticky;top:0;z-index:40;background:var(--bar);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:20px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.4px;flex:none}
+.logo .mk{width:38px;height:38px;display:block}.bsmark{width:100%;height:100%;display:block}
+
+.logo small{display:block;font-size:10.5px;font-weight:600;color:var(--mut);letter-spacing:0;margin-top:-3px}
+.dnav{display:flex;gap:4px}
+.dnav a{padding:8px 12px;border-radius:9px;font-weight:700;font-size:14px;color:var(--ink2)}
+.dnav a:hover{background:var(--soft)}
+.dnav a.on{color:var(--brand);background:var(--brandS)}
+.sbox{flex:1;max-width:380px;position:relative;margin-left:auto}
+.sbox input{width:100%;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--soft);padding:0 14px 0 40px;font-size:14px;outline:none}
+.sbox input:focus{background:var(--sf);border-color:var(--brand)}
+.sbox svg{position:absolute;left:12px;top:10px;color:var(--mut)}
+.bar .rt{display:flex;align-items:center;gap:8px}
+.ib{width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--sf);display:grid;place-items:center;position:relative;color:var(--ink2)}
+.ib:hover{background:var(--soft)}
+.ib .dot{position:absolute;top:8px;right:9px;width:8px;height:8px;border-radius:50%;background:var(--red);border:2px solid var(--sf)}
+.demo{font-size:11px;font-weight:800;background:var(--goldS);color:#8a5a00;border:1px solid #f0d9a5;padding:3px 9px;border-radius:99px}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid transparent;border-radius:10px;padding:0 18px;height:44px;font-weight:700;font-size:14.5px;background:var(--brand);color:#fff;white-space:nowrap;transition:background .15s,transform .05s}
+.btn:hover{background:var(--brand2)}
+.btn:active{transform:translateY(1px)}
+.btn.dark{background:var(--inv);color:var(--invtx)}.btn.dark:hover{opacity:.9}
+.btn.gold{background:var(--gold);color:#1b1300}.btn.gold:hover{background:#c4881a}
+.btn.out{background:var(--sf);color:var(--ink);border-color:var(--line)}.btn.out:hover{background:var(--soft)}
+.btn.ghost{background:transparent;color:var(--ink2)}.btn.ghost:hover{background:var(--soft)}
+.btn.danger{background:var(--sf);color:var(--red);border-color:#f1c9c1}
+.btn.sm{height:34px;padding:0 12px;font-size:13px;border-radius:8px}
+.btn.lg{height:50px;padding:0 24px;font-size:15.5px}
+.btn.block{width:100%}
+.btn[disabled]{opacity:.55;pointer-events:none}
+.fbtn{height:32px;padding:0 14px;border-radius:8px;font-weight:700;font-size:13px;border:1px solid var(--inv);background:var(--inv);color:var(--invtx)}
+.fbtn.on{background:var(--sf);color:var(--ink);border-color:var(--line)}
+/* hero */
+.hero{padding:56px 0 48px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,var(--sf), var(--bg))}
+.hero-in{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--brand);background:var(--brandS);padding:6px 12px;border-radius:99px}
+.kicker i{width:7px;height:7px;border-radius:50%;background:var(--brand)}
+.hero h1{font-family:var(--fs);font-weight:800;font-size:clamp(32px,5.2vw,56px);line-height:1.15;letter-spacing:-.5px;margin:18px 0 16px}
+.hero h1 span{color:var(--brand)}
+.hero p.lead{font-size:17px;color:var(--ink2);max-width:540px}
+.hsearch{display:flex;gap:8px;margin-top:26px;max-width:520px;background:var(--sf);border:1px solid var(--line);border-radius:12px;padding:6px;box-shadow:var(--sh2)}
+.hsearch input{flex:1;border:0;outline:0;padding:0 10px;font-size:15px;min-width:0;background:transparent}
+.hstats{display:flex;gap:32px;margin-top:28px}
+.hstats b{display:block;font-size:26px;font-weight:800;letter-spacing:-.5px}
+.hstats span{font-size:13px;color:var(--mut);font-weight:600}
+.hero-art{position:relative;height:420px;border-radius:24px;background:var(--brand);overflow:hidden}
+.hero-art:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 46px,rgba(255,255,255,.05) 46px 47px)}
+.hero-art .c{position:absolute;width:150px;aspect-ratio:2/3;border-radius:4px;overflow:hidden;box-shadow:-6px 0 0 rgba(0,0,0,.12) inset,0 24px 40px -14px rgba(0,0,0,.55)}
+.hero-art .c:nth-child(1){left:9%;top:70px;transform:rotate(-7deg)}
+.hero-art .c:nth-child(2){left:34%;top:34px;width:172px;z-index:2}
+.hero-art .c:nth-child(3){right:9%;top:78px;transform:rotate(7deg)}
+.hero-art .badge{position:absolute;left:24px;right:24px;bottom:22px;z-index:3;background:var(--sf);border-radius:14px;padding:14px 16px;display:flex;align-items:center;gap:12px;box-shadow:var(--sh2)}
+.hero-art .badge b{display:block;font-size:14px}
+.hero-art .badge span{font-size:12.5px;color:var(--mut)}
+/* trust */
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:-1px;padding:28px 0}
+.trust>div{display:flex;gap:14px;align-items:flex-start}
+.trust .ic{width:42px;height:42px;border-radius:11px;background:var(--sf);border:1px solid var(--line);display:grid;place-items:center;color:var(--brand);flex:none}
+.trust b{display:block;font-size:14.5px}
+.trust span{font-size:13px;color:var(--mut)}
+/* sections */
+.sec{padding:28px 0}
+.sh{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:18px}
+.sh h2{font-family:var(--fs);font-size:24px;font-weight:800;letter-spacing:-.3px;line-height:1.25}
+.sh p{font-size:14px;color:var(--mut);margin-top:2px}
+.sh a{font-size:14px;font-weight:700;color:var(--brand);white-space:nowrap}
+.tabsbar{display:flex;gap:24px;border-bottom:1px solid var(--line);margin-bottom:14px}
+.tabsbar button{border:0;background:none;padding:10px 0;font-weight:700;color:var(--mut);border-bottom:2px solid transparent;margin-bottom:-1px}
+.tabsbar button.on{color:var(--ink);border-color:var(--ink)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 16px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;height:34px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:var(--sf);font-weight:600;font-size:13.5px;color:var(--ink2);white-space:nowrap}
+.chip:hover{border-color:#cfcabd}
+.chip.on{background:var(--inv);border-color:var(--inv);color:var(--invtx)}
+/* books */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:28px 20px}
+.book{display:flex;flex-direction:column}.book .bl{display:block}
+.ba:hover{color:var(--ink)}
+.bact{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}
+.cb{height:34px;border-radius:8px;border:1px solid var(--line);background:var(--sf);font-weight:700;font-size:12.5px;color:var(--ink);display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;padding:0 6px}
+.cb:hover{border-color:var(--mut)}
+.cb.on{color:var(--mut)}
+.cb.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.cb.wait{background:var(--goldS);border-color:var(--goldS);color:#7a5300}
+html[data-theme=dark] .cb.pri{color:#06140e}html[data-theme=dark] .cb.wait{color:#f3d08a}
+.bact:has(> :only-child){grid-template-columns:1fr}
+.cov{aspect-ratio:2/3;border-radius:4px;overflow:hidden;background:var(--soft2);position:relative;box-shadow:inset 4px 0 0 rgba(0,0,0,.08),var(--sh1),0 14px 24px -16px rgba(15,20,25,.45);transition:transform .2s,box-shadow .2s}
+.book .bl:hover .cov{transform:translateY(-4px);box-shadow:inset 4px 0 0 rgba(0,0,0,.08),0 22px 30px -16px rgba(15,20,25,.5)}
+.cov img{width:100%;height:100%;object-fit:cover}
+.cov .tag{position:absolute;left:8px;top:8px;font-size:11px;font-weight:800;border-radius:6px;padding:3px 8px;background:var(--sf);color:var(--ink)}
+.cov .tag.free{background:var(--brand);color:#fff}
+.cov .tag.ft{background:var(--gold);color:#1b1300}
+.bt{font-weight:700;font-size:14.5px;line-height:1.4;margin-top:12px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ba{font-size:13px;color:var(--mut);display:flex;align-items:center;gap:4px;margin-top:3px;white-space:nowrap;overflow:hidden}
+.bp{display:flex;align-items:center;justify-content:space-between;margin-top:6px;font-weight:800;font-size:15px}
+.bp small{font-size:12px;font-weight:600;color:var(--mut)}
+.gen{width:100%;height:100%;background:var(--c);color:#fff;display:flex;flex-direction:column;justify-content:space-between;padding:18px 14px 16px 20px;position:relative}
+.gen:before{content:"";position:absolute;left:8px;top:0;bottom:0;width:2px;background:rgba(255,255,255,.18)}
+.gen .gt{font-family:var(--fs);font-weight:800;font-size:18px;line-height:1.25}
+.gen .ga{font-size:11px;opacity:.85;border-top:1px solid rgba(255,255,255,.35);padding-top:8px;letter-spacing:.3px}
+.shelf{display:grid;grid-auto-flow:column;grid-auto-columns:168px;gap:20px;overflow-x:auto;padding-bottom:8px;scrollbar-width:none}
+.shelf::-webkit-scrollbar{display:none}
+/* sellers */
+.sellers{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.seller{display:flex;align-items:center;gap:12px;background:var(--sf);border:1px solid var(--line);border-radius:var(--r);padding:14px}
+.seller .mid{flex:1;min-width:0}
+.seller .nm{font-weight:700;display:flex;align-items:center;gap:4px;white-space:nowrap;overflow:hidden}
+.seller .sub{font-size:12.5px;color:var(--mut)}
+.av{width:44px;height:44px;border-radius:50%;overflow:hidden;flex:none;display:grid;place-items:center;font-weight:800;color:#fff;background:var(--c,#0B6E4F);font-size:16px}
+.av img{width:100%;height:100%;object-fit:cover}
+.av.sm{width:32px;height:32px;font-size:13px}
+.vb{width:16px;height:16px;flex:none;display:inline-block}
+
+/* intro walker */
+#intro{position:fixed;inset:0;z-index:100;background:var(--bg);display:grid;place-items:center;overflow:hidden;transition:opacity .45s ease}
+#intro.out{opacity:0;pointer-events:none}
+#intro .sc{position:relative;width:min(86vw,420px);height:400px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+#intro .sc:before{content:"";position:absolute;left:-40vw;right:-40vw;top:318px;height:2px;background:var(--line)}
+.walker{position:relative;width:150px;height:330px;animation:walkIn 1.9s cubic-bezier(.3,.6,.4,1) both}
+.bob{position:absolute;left:0;right:0;bottom:6px;animation:bob .32s ease-in-out 6 alternate}
+.sign{width:120px;height:120px;margin:0 auto -24px;position:relative;z-index:2;filter:drop-shadow(0 10px 14px rgba(0,0,0,.25));animation:signUp .5s 1.95s cubic-bezier(.3,1.6,.5,1) both}
+.man{display:block;width:120px;margin:0 auto;overflow:visible}
+.legF{transform-origin:60px 130px;animation:legA .32s ease-in-out 6 alternate}
+.legB{transform-origin:60px 130px;animation:legB .32s ease-in-out 6 alternate}
+.armL,.armR{transform-origin:60px 74px}
+.shadow{position:absolute;left:50%;bottom:0;width:90px;height:12px;margin-left:-45px;border-radius:50%;background:rgba(0,0,0,.12)}
+.word{text-align:center;margin-top:30px;opacity:0;animation:wordIn .5s 2.05s ease both}
+.word b{display:block;font-size:30px;font-weight:800;letter-spacing:-.6px;color:var(--ink)}.word b span{color:var(--brand)}
+.word small{font-size:14px;color:var(--mut);font-weight:600}
+@keyframes walkIn{from{transform:translateX(-75vw)}to{transform:translateX(0)}}
+@keyframes bob{from{transform:translateY(0)}to{transform:translateY(-6px)}}
+@keyframes legA{from{transform:rotate(-24deg)}to{transform:rotate(24deg)}}
+@keyframes legB{from{transform:rotate(24deg)}to{transform:rotate(-24deg)}}
+@keyframes signUp{0%{transform:translateY(0) scale(1)}60%{transform:translateY(-16px) scale(1.12)}100%{transform:translateY(-8px) scale(1.06)}}
+@keyframes wordIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.walker,.bob,.legF,.legB,.sign{animation:none}.word{animation-delay:0s}}
+/* wallet + app band */
+.wal{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:var(--dk);color:#fff;border-radius:20px;padding:26px 28px}
+.wal span{font-size:13.5px;color:#b8c0c8;font-weight:600}.wal b{display:block;font-size:40px;font-weight:800;letter-spacing:-1px;line-height:1.2}.wal b small{font-size:18px;color:#b8c0c8}.wal em{font-style:normal;font-size:13px;color:#9aa4ae}
+.amt{white-space:nowrap}.amt.in{color:var(--brand)}.amt.out{color:var(--mut)}
+.appband{display:flex;align-items:center;gap:18px;background:var(--sf);border:1px solid var(--line);border-radius:20px;padding:20px 22px;margin:20px 0 0;flex-wrap:wrap}
+.appband .ai{width:58px;height:58px;flex:none}.appband .at{flex:1;min-width:200px}.appband b{display:block;font-size:17px}.appband span{color:var(--mut);font-size:14px}.appband .ab{display:flex;gap:8px;flex-wrap:wrap}
+/* CTA */
+.cta{background:var(--dk);color:#fff;border-radius:24px;padding:40px;display:grid;grid-template-columns:1fr 1.2fr;gap:36px;align-items:center;margin:20px 0 40px}
+.cta h2{font-family:var(--fs);font-size:30px;line-height:1.25}
+.cta p{color:#b8c0c8;margin:10px 0 22px}
+.steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.steps3>div{background:#1b2229;border:1px solid #2a333c;border-radius:14px;padding:18px}
+.steps3 b{display:block;font-size:14.5px;margin:10px 0 4px}
+.steps3 span{font-size:13px;color:#9aa4ae}
+.steps3 .n{width:30px;height:30px;border-radius:8px;background:var(--gold);color:#1b1300;display:grid;place-items:center;font-weight:800}
+/* page bits */
+.page{padding:28px 0 40px}
+.crumb{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:14px;color:var(--mut);margin-bottom:20px}
+.crumb:hover{color:var(--ink)}
+.card{background:var(--sf);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--mut)}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px;background:var(--soft);color:var(--ink2)}
+.pill.green{background:var(--brandS);color:var(--brand)}
+/* book detail */
+.bd{display:grid;grid-template-columns:300px 1fr 320px;grid-template-areas:"cov head buy" "cov about buy";grid-template-rows:auto 1fr;gap:28px 40px;align-items:start}.bd>.cv{grid-area:cov}.bd>.head{grid-area:head}.bd>.buy{grid-area:buy}.bd>.about{grid-area:about}
+.bd .cov{max-width:300px}
+.bd h1{font-family:var(--fs);font-size:clamp(26px,3.6vw,38px);line-height:1.2;letter-spacing:-.3px;margin:12px 0 6px}
+.bd .by{color:var(--mut);font-size:15px}
+.bd .by a{color:var(--ink);font-weight:700}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:12px;margin:22px 0 0;background:var(--sf)}
+.facts>div{padding:12px 14px;border-right:1px solid var(--line)}
+.facts>div:last-child{border:0}
+.facts span{display:block;font-size:12px;color:var(--mut);font-weight:600}
+.facts b{font-size:15px}
+.desc{white-space:pre-wrap;color:var(--ink2);font-size:15.5px;line-height:1.75}
+.buy{position:sticky;top:84px}
+.buy .price{font-size:32px;font-weight:800;letter-spacing:-.6px}
+.buy .note{display:flex;gap:10px;font-size:13px;color:var(--mut);margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+.state{border-radius:10px;padding:12px 14px;font-weight:600;font-size:14px;margin-bottom:12px}
+.state.wait{background:var(--goldS);color:#7a5300}
+.state.ok{background:var(--brandS);color:#0a5a40}
+.state.bad{background:var(--redS);color:#8c2a1e}
+.sline{display:flex;align-items:center;gap:12px;margin-top:18px}
+.sline .mid{flex:1;min-width:0}
+.sline b{display:flex;align-items:center;gap:4px}
+.sline span{font-size:13px;color:var(--mut)}
+/* profile */
+.pcover{height:220px;background:var(--brand) center/cover no-repeat;position:relative;overflow:hidden}.pcover.img:before{display:none}.pcover.img:after{content:"";position:absolute;inset:auto 0 0 0;height:40%;background:linear-gradient(transparent,rgba(0,0,0,.25))}
+.pcover .cbtn{position:absolute;right:20px;bottom:16px;z-index:2;display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 14px;border-radius:10px;border:0;background:rgba(15,20,25,.65);color:#fff;font-weight:700;font-size:13px;backdrop-filter:blur(6px)}
+.pcover .cbtn:hover{background:rgba(15,20,25,.8)}
+.pcover .wrap{position:relative;height:100%}
+.pcover:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 46px,rgba(255,255,255,.06) 46px 47px)}
+.phead{display:flex;align-items:flex-end;gap:22px;margin-top:-56px;position:relative}
+.phead .av{width:124px;height:124px;font-size:46px;border:5px solid var(--bg)}
+.phead .pinfo{flex:1;min-width:0;padding-bottom:8px}
+.phead h1{font-size:28px;font-weight:800;letter-spacing:-.5px;display:flex;align-items:center;gap:8px}
+.phead h1 .vb{width:24px;height:24px}
+.phead .acts{display:flex;gap:8px;padding-bottom:12px}
+.pstats{display:flex;gap:28px;margin:18px 0 6px}
+.pstats>*{border:0;background:none;text-align:left;padding:0}
+.pstats b{font-size:18px;font-weight:800;margin-right:5px}
+.pstats span{color:var(--mut);font-size:14px}
+.bio{max-width:640px;color:var(--ink2);white-space:pre-wrap;margin-top:8px}
+/* forms */
+.form{display:grid;gap:16px}
+.form label{display:grid;gap:6px;font-weight:700;font-size:13.5px;color:var(--ink2)}
+.form small{font-weight:500;color:var(--mut);font-size:12.5px}
+input,select,textarea{width:100%;border:1px solid var(--line);background:var(--sf);border-radius:10px;padding:11px 13px;font-size:16px;outline:none;transition:border .15s,box-shadow .15s}
+input:focus,select:focus,textarea:focus{border-color:var(--brand);box-shadow:0 0 0 3px var(--brandS)}
+textarea{min-height:120px;resize:vertical}
+input[type=file]{padding:9px;background:var(--soft);font-size:14px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.meter{height:6px;border-radius:99px;background:var(--soft2);overflow:hidden;margin-top:6px}
+.meter i{display:block;height:100%;background:var(--brand)}
+.meter.over i{background:var(--red)}
+.mtext{font-size:12.5px;font-weight:700;margin-top:4px}
+.check{display:flex!important;gap:10px!important;align-items:flex-start;font-weight:500!important}
+.check input{width:18px;height:18px;flex:none;margin-top:3px;accent-color:var(--brand)}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:var(--soft);border-radius:10px;padding:4px;gap:4px}
+.seg button{border:0;background:transparent;border-radius:7px;height:38px;font-weight:700;font-size:14px;color:var(--mut)}
+.seg button.on{background:var(--sf);color:var(--ink);box-shadow:var(--sh1)}
+/* dashboard */
+.layout2{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:start}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.kpi{background:var(--sf);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+.kpi span{font-size:12.5px;color:var(--mut);font-weight:600}
+.kpi b{display:block;font-size:24px;font-weight:800;letter-spacing:-.5px;margin-top:4px}
+.kpi.hl{background:var(--dk);border-color:var(--dk);color:#fff}.kpi.hl span{color:#a8b1ba}
+.rows{background:var(--sf);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.row{display:flex;align-items:center;gap:14px;padding:14px 16px;border-bottom:1px solid var(--line)}
+.row:last-child{border:0}
+.row .cov{width:52px;flex:none;border-radius:3px}
+.row .gen .gt{font-size:8px}.row .gen .ga{display:none}.row .gen{padding:6px}
+.row .mid{flex:1;min-width:0}
+.row .mid b{display:block;line-height:1.35;font-size:14.5px}
+.row .mid span{font-size:13px;color:var(--mut)}
+.st{display:inline-block;font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:99px;white-space:nowrap}
+.st.pending{background:var(--goldS);color:#7a5300}.st.approved,.st.live{background:var(--brandS);color:#0a5a40}.st.rejected,.st.blocked{background:var(--redS);color:#8c2a1e}
+.empty{text-align:center;padding:48px 20px;color:var(--mut)}
+.empty .ei{width:56px;height:56px;border-radius:16px;background:var(--soft);display:grid;place-items:center;margin:0 auto 14px;color:var(--mut)}
+.empty b{display:block;color:var(--ink);font-size:16px;margin-bottom:4px}
+.acc{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--bg)}
+.acc .mid{flex:1}
+.acc b{font-size:17px;letter-spacing:.5px}
+.steps{counter-reset:s;list-style:none;display:grid;gap:12px}
+.steps li{counter-increment:s;display:flex;gap:12px;font-size:14.5px}
+.steps li:before{content:counter(s);flex:none;width:24px;height:24px;border-radius:7px;background:var(--inv);color:var(--invtx);font-weight:800;display:grid;place-items:center;font-size:12px;margin-top:1px}
+.info{display:flex;gap:12px;background:var(--brandS);color:#0a4d37;border-radius:12px;padding:14px 16px;font-size:14px}
+.info.gold{background:var(--goldS);color:#6a4600}
+/* notice strip */
+.nstrip{background:var(--dk);color:#fff;font-size:13.5px}
+.nstrip .wrap{display:flex;align-items:center;gap:12px;min-height:42px;padding-top:6px;padding-bottom:6px}
+.nstrip b{color:var(--gold)}
+.nstrip .x{margin-left:auto;background:none;border:0;color:#9aa4ae;font-size:18px}
+/* footer */
+.foot{border-top:1px solid var(--line);margin-top:20px;padding:36px 0;color:var(--mut);font-size:13.5px}
+.foot .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+/* tabs bottom */
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--bar);backdrop-filter:blur(12px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);display:none}
+.tabs .in{display:grid;grid-template-columns:repeat(5,1fr);height:64px;align-items:center}
+.tabs a{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;font-weight:700;color:var(--mut)}
+.tabs a.on{color:var(--brand)}
+.tabs a.plus span{width:46px;height:34px;border-radius:10px;background:var(--inv);display:grid;place-items:center;color:var(--invtx)}
+/* sheet */
+.sheet{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;padding:20px}
+.sheet[hidden]{display:none}
+.sheet-bg{position:absolute;inset:0;background:rgba(15,20,25,.55)}
+.sheet-card{position:relative;background:var(--sf);width:100%;max-width:480px;max-height:90vh;overflow:auto;border-radius:20px;padding:26px 24px;animation:pop .2s ease;box-shadow:0 30px 80px -20px rgba(0,0,0,.4)}
+.sheet-card h3{font-family:var(--fs);font-size:23px;margin-bottom:6px;padding-right:40px;line-height:1.3}
+.sheet-card .subt{color:var(--mut);font-size:14px;margin-bottom:18px}
+.sheet-x{position:absolute;right:16px;top:16px;width:34px;height:34px;border-radius:9px;border:1px solid var(--line);background:var(--sf);display:grid;place-items:center;color:var(--mut)}
+@keyframes pop{from{transform:translateY(12px) scale(.98);opacity:0}}
+#toast{position:fixed;left:50%;bottom:92px;transform:translate(-50%,20px);background:var(--dk);color:#fff;padding:12px 18px;border-radius:12px;font-weight:600;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:80;max-width:90vw;text-align:center;box-shadow:var(--sh2)}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toast.bad{background:var(--red)}
+.skel{border-radius:14px;background:linear-gradient(90deg,var(--soft),#f9f8f4,var(--soft));background-size:200% 100%;animation:sk 1.2s infinite}
+@keyframes sk{to{background-position:-200% 0}}
+.ulist .urow{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.ulist .urow:last-child{border:0}
+.ulist .mid{flex:1;min-width:0}
+.ulist b{display:flex;align-items:center;gap:4px;font-size:14.5px}
+.ulist span{font-size:13px;color:var(--mut)}
+.nlist .n{padding:14px 0;border-bottom:1px solid var(--line)}
+.nlist .n:last-child{border:0}
+.nlist b{display:block}
+.nlist p{color:var(--ink2);font-size:14px;white-space:pre-wrap}
+.nlist small{color:var(--mut);font-size:12px}
+@media(max-width:1020px){
+  .bd{grid-template-columns:240px 1fr;grid-template-areas:"cov head" "cov buy" "about about"}
+  .bd .buy{position:static}
+  .layout2{grid-template-columns:1fr}
+}
+@media(max-width:860px){
+  .dnav,.sbox{display:none}
+  .tabs{display:block}
+  .bar .rt{margin-left:auto}
+  .hero{padding:32px 0 28px}
+  .hero-in{grid-template-columns:1fr;gap:28px}
+  .hero-art{height:300px;border-radius:18px}
+  .hero-art .c{width:110px}.hero-art .c:nth-child(2){width:128px}
+  .hero p.lead{font-size:15.5px}
+  .trust{grid-template-columns:1fr;gap:14px;padding:22px 0}
+  .cta{grid-template-columns:1fr;padding:26px 22px;border-radius:18px}
+  .steps3{grid-template-columns:1fr}
+  .kpis{grid-template-columns:1fr 1fr}
+  .two{grid-template-columns:1fr}
+  .sheet{align-items:flex-end;padding:0}
+  .sheet-card{border-radius:20px 20px 0 0;max-height:92vh;padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+}
+@media(max-width:640px){
+  .hide-s,.logo small{display:none}
+  .bar{gap:10px}.bar .rt{gap:6px}.ib{width:36px;height:36px}
+  .wrap{padding:0 16px}
+  .grid{grid-template-columns:repeat(2,1fr);gap:22px 14px}
+  .shelf{grid-auto-columns:138px;gap:14px}
+  .bd{grid-template-columns:1fr;grid-template-areas:"cov" "head" "buy" "about";gap:20px}
+  .bd .cov{max-width:190px;margin:0 auto}
+  .bd .head{text-align:center}
+  .hstats{gap:22px}.hstats b{font-size:22px}
+  .pcover{height:140px}
+  .pcover .cbtn{right:12px;bottom:12px;height:32px;padding:0 10px;font-size:12px}
+  .phead{flex-direction:column;align-items:flex-start;gap:12px;margin-top:-50px}
+  .phead .av{width:96px;height:96px;font-size:36px}
+  .phead .acts{padding:0}
+  .sh h2{font-size:21px}
+  .facts b{font-size:14px}
+}
+
+html[data-theme=dark]{--bg:#0D1114;--sf:#151A1F;--soft:#1C2228;--soft2:#232A31;--ink:#E9EDF0;--ink2:#C3CBD3;--mut:#8D98A3;--line:#283038;
+  --brand:#2BB585;--brand2:#249c72;--brandS:#123A2D;--gold:#E7A93A;--goldS:#3A2D12;--red:#EF6A5A;--redS:#3D1E1A;
+  --inv:#E9EDF0;--invtx:#0D1114;--dk:#1B2228;--bar:rgba(16,21,25,.9);--sh2:0 12px 32px -12px rgba(0,0,0,.6);color-scheme:dark}
+html[data-theme=dark] .btn{color:#06140e}html[data-theme=dark] .btn.out,html[data-theme=dark] .btn.ghost,html[data-theme=dark] .btn.danger{color:var(--ink)}html[data-theme=dark] .btn.danger{color:var(--red);border-color:#5a2a24}
+html[data-theme=dark] .btn.dark{color:var(--invtx)}html[data-theme=dark] .cov .tag{color:#111}
+html[data-theme=dark] .state.wait{color:#f3d08a}html[data-theme=dark] .state.ok{color:#8fe0bf}html[data-theme=dark] .state.bad{color:#f3a99e}
+html[data-theme=dark] .info{color:#a8e3c9}html[data-theme=dark] .info.gold{color:#f3d08a}html[data-theme=dark] .demo{border-color:#5a4517;color:var(--gold)}
+html[data-theme=dark] .st.pending{color:#f3d08a}html[data-theme=dark] .st.approved,html[data-theme=dark] .st.live{color:#8fe0bf}html[data-theme=dark] .st.rejected,html[data-theme=dark] .st.blocked{color:#f3a99e}
+html[data-theme=dark] .pill.green{color:#8fe0bf}html[data-theme=dark] .kicker{color:#8fe0bf}html[data-theme=dark] .hero h1 span{color:var(--brand)}
+html[data-theme=dark] .hero-art{background-color:#123A2D}html[data-theme=dark] .pcover{background-color:#123A2D}html[data-theme=dark] .logo .mk{color:#06140e}
+.tg{width:40px;font-weight:800;font-size:12.5px}
+</style>
+<script>(function(){try{var t=localStorage.getItem("bs_theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.dataset.theme=t}catch(e){}})()</script>
+</head>
+<body>
+<div id="intro" aria-hidden="true">
+  <div class="sc">
+    <div class="walker">
+      <div class="bob">
+        <div class="sign"><svg class="bsmark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs> <linearGradient id="ing" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11895F"/><stop offset="1" stop-color="#075239"/></linearGradient> <linearGradient id="ingold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4B740"/><stop offset="1" stop-color="#D48B12"/></linearGradient> <linearGradient id="inpg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E4F1EB"/></linearGradient> <linearGradient id="inpg2" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E4F1EB"/></linearGradient></defs><rect x="0" y="0" width="512" height="512" rx="116" ry="116" fill="url(#ing)"/><path d="M96 372 C150 352 214 356 256 384 C298 356 362 352 416 372 L416 392 C362 374 298 378 256 404 C214 378 150 374 96 392 Z" fill="#06432F" opacity="0.55"/><path d="M248 178 C210 150 152 142 104 156 L104 362 C152 348 210 354 248 380 Z" fill="url(#inpg)"/><path d="M264 178 C302 150 360 142 408 156 L408 362 C360 348 302 354 264 380 Z" fill="url(#inpg2)"/><g stroke="#9FCDB9" stroke-width="9" stroke-linecap="round" fill="none"> <path d="M134 202 C168 194 200 196 226 208"/><path d="M134 236 C168 228 200 230 226 242"/><path d="M134 270 C168 262 200 264 226 276"/><path d="M134 304 C160 298 186 300 206 308"/> <path d="M282 208 C296 202 312 199 326 198"/><path d="M282 242 C296 236 312 233 326 232"/><path d="M282 276 C296 270 312 267 326 266"/><path d="M282 310 C296 304 312 301 326 300"/></g><path d="M344 146 L386 146 L386 330 L365 310 L344 330 Z" fill="url(#ingold)"/><path d="M344 146 L386 146 L386 160 L344 160 Z" fill="#C27C0E" opacity=".55"/></svg></div>
+        <svg class="man" viewBox="0 0 120 210">
+          <g class="armL"><path d="M44 74 L30 28" stroke="#7A4A2A" stroke-width="11" stroke-linecap="round"/></g>
+          <g class="armR"><path d="M76 74 L90 28" stroke="#7A4A2A" stroke-width="11" stroke-linecap="round"/></g>
+          <g class="legB"><path d="M54 130 L50 184" stroke="#1E2A33" stroke-width="15" stroke-linecap="round"/><path d="M42 190 L58 190" stroke="#0F1419" stroke-width="11" stroke-linecap="round"/></g>
+          <path d="M40 72 Q60 64 80 72 L84 132 Q60 140 36 132 Z" fill="#0B6E4F"/>
+          <path d="M52 72 L60 86 L68 72" fill="#F6F1E4"/>
+          <g class="legF"><path d="M66 130 L70 184" stroke="#26343F" stroke-width="15" stroke-linecap="round"/><path d="M62 190 L80 190" stroke="#0F1419" stroke-width="11" stroke-linecap="round"/></g>
+          <rect x="52" y="56" width="16" height="14" rx="5" fill="#7A4A2A"/>
+          <circle cx="60" cy="42" r="19" fill="#8D5524"/>
+          <path d="M41 40 Q42 20 60 20 Q78 20 79 40 Q72 30 60 31 Q48 30 41 40 Z" fill="#1B1B1B"/>
+          <circle cx="53" cy="44" r="2" fill="#1B1B1B"/><circle cx="67" cy="44" r="2" fill="#1B1B1B"/>
+          <path d="M54 51 Q60 55 66 51" stroke="#3A1E0E" stroke-width="2" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <i class="shadow"></i>
+    </div>
+    <div class="word"><b>Book <span>Store</span></b><small>የዲጂታል መጽሐፍት ገበያ</small></div>
+  </div>
+</div>
+<script>(function(){var d=document.getElementById("intro");try{if(sessionStorage.getItem("bs_intro")){d.remove();return}sessionStorage.setItem("bs_intro","1")}catch(e){}
+var done=function(){if(!d.parentNode)return;d.classList.add("out");setTimeout(function(){d.remove()},450)};d.addEventListener("click",done);setTimeout(done,3300)})()</script>
+<header class="appbar"><div class="wrap bar">
+  <a class="logo" href="#/"><span class="mk"><svg class="bsmark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs> <linearGradient id="bsg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11895F"/><stop offset="1" stop-color="#075239"/></linearGradient> <linearGradient id="bsgold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4B740"/><stop offset="1" stop-color="#D48B12"/></linearGradient> <linearGradient id="bspg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E4F1EB"/></linearGradient> <linearGradient id="bspg2" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E4F1EB"/></linearGradient></defs><rect x="0" y="0" width="512" height="512" rx="116" ry="116" fill="url(#bsg)"/><path d="M96 372 C150 352 214 356 256 384 C298 356 362 352 416 372 L416 392 C362 374 298 378 256 404 C214 378 150 374 96 392 Z" fill="#06432F" opacity="0.55"/><path d="M248 178 C210 150 152 142 104 156 L104 362 C152 348 210 354 248 380 Z" fill="url(#bspg)"/><path d="M264 178 C302 150 360 142 408 156 L408 362 C360 348 302 354 264 380 Z" fill="url(#bspg2)"/><g stroke="#9FCDB9" stroke-width="9" stroke-linecap="round" fill="none"> <path d="M134 202 C168 194 200 196 226 208"/><path d="M134 236 C168 228 200 230 226 242"/><path d="M134 270 C168 262 200 264 226 276"/><path d="M134 304 C160 298 186 300 206 308"/> <path d="M282 208 C296 202 312 199 326 198"/><path d="M282 242 C296 236 312 233 326 232"/><path d="M282 276 C296 270 312 267 326 266"/><path d="M282 310 C296 304 312 301 326 300"/></g><path d="M344 146 L386 146 L386 330 L365 310 L344 330 Z" fill="url(#bsgold)"/><path d="M344 146 L386 146 L386 160 L344 160 Z" fill="#C27C0E" opacity=".55"/></svg></span><span>Book Store<small>የዲጂታል መጽሐፍት ገበያ</small></span></a>
+  <nav class="dnav"><a href="#/" data-nav="">መነሻ</a><a href="#/search" data-nav="search">መጽሐፍት</a><a href="#/lib" data-nav="lib">የኔ መጽሐፍት</a><a href="#/sell" data-nav="sell">ሽጥ</a></nav>
+  <form class="sbox" id="topSearch"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input name="q" placeholder="መጽሐፍ ወይም ደራሲ ይፈልጉ…"></form>
+  <div class="rt" id="topRt"></div>
+</div></header>
+<div id="nstrip"></div>
+<main id="view"></main>
+<footer class="foot"><div class="wrap"><div><b style="color:var(--ink)">Book Store</b> · የኢትዮጵያ የዲጂታል መጽሐፍት ገበያ<br>© <span id="yr"></span> — መብቱ በሕግ የተጠበቀ ነው።</div><div id="footTg"></div></div></footer>
+<nav class="tabs"><div class="in">
+  <a href="#/" data-nav=""><svg class="i" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>መነሻ</a>
+  <a href="#/search" data-nav="search"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>ፈልግ</a>
+  <a href="#/sell" data-nav="sell" class="plus"><span><svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span>ሽጥ</a>
+  <a href="#/lib" data-nav="lib"><svg class="i" viewBox="0 0 24 24"><path d="M4 4h4v16H4zM10 4h4v16h-4z"/><path d="m16 5 3.8-1 2.2 15.5-3.8 1z"/></svg>የኔ መጽሐፍት</a>
+  <a href="#/me" data-nav="me"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>እኔ</a>
+</div></nav>
+<div id="sheet" class="sheet" hidden><div class="sheet-bg" data-act="close"></div><div class="sheet-card"><button class="sheet-x" data-act="close" aria-label="ዝጋ"><svg class="i" viewBox="0 0 24 24" style="width:18px;height:18px"><path d="M18 6 6 18M6 6l12 12"/></svg></button><div id="sheetBody"></div></div></div>
+<div id="toast"></div>
+<script>document.getElementById("yr").textContent = new Date().getFullYear();</script>
+<script type="module">
+const MARK = '<svg class="bsmark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs> <linearGradient id="bsg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11895F"/><stop offset="1" stop-color="#075239"/></linearGradient> <linearGradient id="bsgold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4B740"/><stop offset="1" stop-color="#D48B12"/></linearGradient> <linearGradient id="bspg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E4F1EB"/></linearGradient> <linearGradient id="bspg2" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E4F1EB"/></linearGradient></defs><rect x="0" y="0" width="512" height="512" rx="116" ry="116" fill="url(#bsg)"/><path d="M96 372 C150 352 214 356 256 384 C298 356 362 352 416 372 L416 392 C362 374 298 378 256 404 C214 378 150 374 96 392 Z" fill="#06432F" opacity="0.55"/><path d="M248 178 C210 150 152 142 104 156 L104 362 C152 348 210 354 248 380 Z" fill="url(#bspg)"/><path d="M264 178 C302 150 360 142 408 156 L408 362 C360 348 302 354 264 380 Z" fill="url(#bspg2)"/><g stroke="#9FCDB9" stroke-width="9" stroke-linecap="round" fill="none"> <path d="M134 202 C168 194 200 196 226 208"/><path d="M134 236 C168 228 200 230 226 242"/><path d="M134 270 C168 262 200 264 226 276"/><path d="M134 304 C160 298 186 300 206 308"/> <path d="M282 208 C296 202 312 199 326 198"/><path d="M282 242 C296 236 312 233 326 232"/><path d="M282 276 C296 270 312 267 326 266"/><path d="M282 310 C296 304 312 301 326 300"/></g><path d="M344 146 L386 146 L386 330 L365 310 L344 330 Z" fill="url(#bsgold)"/><path d="M344 146 L386 146 L386 160 L344 160 Z" fill="#C27C0E" opacity=".55"/></svg>';
+/* ================================================================
+   ⚙️ CONFIG — የFirebase ማገናኛ (ሌላው ሁሉ ከOwner Panel → ቅንብር ይቀየራል)
+   ================================================================ */
+const CONFIG = {
+  firebase: {
+    apiKey: "AIzaSyBnrl6JHnm2PunO44MqNnu-fasN3CAbyGo",
+    authDomain: "book-store-a705b.firebaseapp.com",
+    databaseURL: "https://book-store-a705b-default-rtdb.firebaseio.com",
+    projectId: "book-store-a705b",
+    storageBucket: "book-store-a705b.firebasestorage.app",
+    messagingSenderId: "354934727834",
+    appId: "1:354934727834:web:37a14a12597269a7d5ab23",
+    measurementId: "G-2CLDVE0N7L"
+  },
+  phoneDomain: "bookstore-phone.app"
+};
+/* ================================================================ */
+
+const DEMO = !CONFIG.firebase.apiKey || /[?&]demo\b/.test(location.search);
+const MAXMB = 3.5, MAX = MAXMB * 1024 * 1024, CH = 700000;
+const DEFAULTS = { commission: 15, minWithdraw: 100, apkUrl: "", telegram: "", tgBot: "", hero: { am: {}, en: {} }, pay: [{ name: "Telebirr", number: "", owner: "" }, { name: "CBE (ንግድ ባንክ)", number: "", owner: "" }] };
+const CATS = ["ፎሬክስ", "ቢዝነስ", "ልብወለድ", "ትምህርት", "ሃይማኖት", "ጤና", "ቴክኖሎጂ", "ታሪክ", "ግጥም", "ሌሎች"];
+const PAYM = ["Telebirr", "CBE (ንግድ ባንክ)", "Awash Bank", "Dashen Bank", "Bank of Abyssinia", "M-Pesa", "ሌላ"];
+
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const num = n => Number(n || 0).toLocaleString("en-US");
+const birr = n => Number(n) > 0 ? num(n) + " ብር" : "ነጻ";
+const mb = b => (b / 1048576).toFixed(2) + " MB";
+const hash = s => { let h = 0; for (const c of String(s)) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h; };
+const PAL = ["#0B6E4F", "#1E3A5F", "#7A4A12", "#1F6F78", "#2E3A35", "#8A5A00", "#24543A", "#0B4F6C", "#5A3D1E"];
+const ago = t => { if (!t) return ""; const m = Math.floor((Date.now() - t) / 60000); if (m < 1) return "አሁን"; if (m < 60) return m + " ደቂቃ በፊት"; const h = Math.floor(m / 60); if (h < 24) return h + " ሰዓት በፊት"; const d = Math.floor(h / 24); if (d < 30) return d + " ቀን በፊት"; return new Date(t).toLocaleDateString("en-GB"); };
+const splitB64 = b => { const a = []; for (let i = 0; i < b.length; i += CH) a.push(b.slice(i, i + CH)); return a; };
+const newest = a => a.sort((x, y) => (y.createdAt || 0) - (x.createdAt || 0));
+function normPhone(s) { s = String(s || "").replace(/[^\d+]/g, ""); if (!s) return ""; if (s[0] === "+") return s; if (s.startsWith("251")) return "+" + s; if (s[0] === "0") return "+251" + s.slice(1); if (s.length === 9) return "+251" + s; return "+" + s; }
+const isEmail = s => String(s).includes("@");
+const loginToEmail = s => isEmail(s) ? String(s).trim().toLowerCase() : normPhone(s).replace("+", "") + "@" + CONFIG.phoneDomain;
+const emailToLogin = e => e && e.endsWith("@" + CONFIG.phoneDomain) ? "+" + e.split("@")[0] : (e || "");
+const handleFrom = s => (String(s).split("@")[0].replace(/[^a-z0-9_.]/gi, "").toLowerCase().slice(-8) || "user") + Math.floor(Math.random() * 90 + 10);
+let toastT;
+function toast(m, bad) { const t = $("#toast"); t.textContent = m; t.className = "show" + (bad ? " bad" : ""); clearTimeout(toastT); toastT = setTimeout(() => t.className = "", 3200); }
+function errMsg(e) {
+  const c = (e && e.code) || "", m = String((e && e.message) || "");
+  const M = {
+    "auth/invalid-email": "email ወይም ስልክ ቁጥሩ ትክክል አይደለም", "auth/email-already-in-use": "ይህ ስልክ/email ቀድሞ ተመዝግቧል — «ግባ» ይጠቀሙ",
+    "auth/weak-password": "የይለፍ ቃል ቢያንስ 6 ፊደል ይሁን", "auth/invalid-credential": "ስልክ/email ወይም የይለፍ ቃል ተሳስቷል",
+    "auth/wrong-password": "የይለፍ ቃል ተሳስቷል", "auth/user-not-found": "አካውንቱ አልተገኘም", "auth/missing-password": "የይለፍ ቃል ያስገቡ",
+    "auth/too-many-requests": "ብዙ ሙከራ ተደርጓል — ትንሽ ቆይተው ይሞክሩ", "auth/operation-not-allowed": "Firebase ላይ Email/Password መግቢያ አልበራም",
+    "auth/unauthorized-domain": "ይህ domain Firebase ላይ አልተፈቀደም (Authorized domains)", "auth/network-request-failed": "ኢንተርኔት ይፈትሹ",
+    "permission-denied": "ፈቃድ የለዎትም — Database Rules ይፈትሹ"
+  };
+  if (/permission.denied/i.test(m + c)) return M["permission-denied"];
+  return M[c] || m || "ስህተት ተፈጥሯል";
+}
+
+/* ---------- files ---------- */
+function compress(file, max, q = .78) {
+  return new Promise((res, rej) => {
+    if (!file) return rej(new Error("ፎቶ ይምረጡ"));
+    if (!file.type.startsWith("image/")) return rej(new Error("ፎቶ ብቻ ያስገቡ"));
+    const r = new FileReader();
+    r.onload = () => { const im = new Image(); im.onload = () => {
+      const s = Math.min(1, max / Math.max(im.width, im.height)), c = document.createElement("canvas");
+      c.width = Math.round(im.width * s); c.height = Math.round(im.height * s);
+      const x = c.getContext("2d"); x.fillStyle = "#fff"; x.fillRect(0, 0, c.width, c.height); x.drawImage(im, 0, 0, c.width, c.height);
+      res(c.toDataURL("image/jpeg", q)); };
+      im.onerror = () => rej(new Error("ፎቶውን መክፈት አልተቻለም")); im.src = r.result; };
+    r.readAsDataURL(file);
+  });
+}
+function checkPdf(file) {
+  if (!file) return "PDF ፋይል ይምረጡ";
+  if (!(file.type === "application/pdf" || /\.pdf$/i.test(file.name))) return "PDF ፋይል ብቻ ነው የሚቀበለው";
+  if (file.size > MAX) return `ፋይሉ ${mb(file.size)} ነው — ከ${MAXMB} MB በላይ አይቀበልም`;
+  return "";
+}
+function readPdf(file) {
+  return new Promise((res, rej) => {
+    const bad = checkPdf(file); if (bad) return rej(new Error(bad));
+    const r = new FileReader();
+    r.onload = () => { const b64 = String(r.result).split(",")[1] || "";
+      if (!atob(b64.slice(0, 8)).startsWith("%PDF")) return rej(new Error("ትክክለኛ PDF ፋይል አይደለም"));
+      res(b64); };
+    r.onerror = () => rej(new Error("ፋይሉን ማንበብ አልተቻለም"));
+    r.readAsDataURL(file);
+  });
+}
+function pdfUrl(b64) {
+  const bin = atob(b64), u = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i);
+  return { url: URL.createObjectURL(new Blob([u], { type: "application/pdf" })), size: u.length };
+}
+let onProgress = () => {};
+
+/* ================================================================
+   DEMO (Firebase ሳይነካ ለመሞከር — ዳታ አይቀመጥም)
+   ================================================================ */
+function demoAPI(COVERS = {}) {
+  const now = Date.now(), D = 864e5, S = { users: {}, priv: {}, pw: {}, mail: {}, books: {}, chunks: {}, purchases: {}, follows: {}, vers: {}, payouts: {}, notices: {}, admins: { admin: true },
+    
+    settings: { commission: 15, telegram: "booksstore_et", tgBot: "BookStoreDemoBot", hero: { am: {}, en: {} }, pay: [{ name: "Telebirr", number: "0900 000 000", owner: "Book Store" }, { name: "CBE (ንግድ ባንክ)", number: "1000 0000 00000", owner: "Book Store" }] } };
+  let cur = null, cb = () => {};
+  const nid = p => p + Math.random().toString(36).slice(2, 9);
+  const pdf = btoa("%PDF-1.4\n1 0 obj<</Type/Catalog/Pages 2 0 R>>endobj\n2 0 obj<</Type/Pages/Kids[3 0 R]/Count 1>>endobj\n3 0 obj<</Type/Page/Parent 2 0 R/MediaBox[0 0 420 300]/Contents 4 0 R/Resources<</Font<</F1 5 0 R>>>>>>endobj\n4 0 obj<</Length 52>>stream\nBT /F1 24 Tf 70 150 Td (Book Store - DEMO PDF) Tj ET\nendstream endobj\n5 0 obj<</Type/Font/Subtype/Type1/BaseFont/Helvetica>>endobj\ntrailer<</Root 1 0 R>>\n%%EOF");
+  const mk = (uid, name, login, o = {}) => { S.users[uid] = { uid, name, handle: o.handle, bio: o.bio || "", avatar: "", verified: !!o.verified, seller: !!o.seller, banned: false, createdAt: now - (o.age || 40) * D };
+    const e = loginToEmail(login); S.pw[e] = "123456"; S.mail[e] = uid; S.priv[uid] = { login, createdAt: now - (o.age || 40) * D }; };
+  mk("admin", "Book Store", "0911000000", { handle: "bookstore", verified: true, seller: true, bio: "የBook Store ይፋዊ አካውንት" });
+  mk("pop", "POP TRADE Academy", "0922000000", { handle: "poptrade", verified: true, seller: true, bio: "📈 የፎሬክስ ትምህርት በአማርኛ — ከመሰረቱ እስከ ፕሮፌሽናል\n12 መጽሐፍት • 1,000+ አንባቢዎች", age: 60 });
+  mk("selam", "ሰላም መጽሐፍት", "selam@demo.et", { handle: "selam.books", seller: true, bio: "ልብወለድና የአዲስ አበባ ታሪኮች" });
+  mk("abel", "Abel Reads", "abel@demo.et", { handle: "abel_reads", verified: true, seller: true, bio: "ቴክኖሎጂ፣ ቢዝነስና ጤና በቀላል አማርኛ" });
+  mk("yonas", "ዮናስ ታደሰ", "0933000000", { handle: "yonas21", bio: "አንባቢ", age: 8 });
+  mk("hana", "ሃና ግርማ", "0944000000", { handle: "hana.writes", bio: "የግጥም መድበል እያዘጋጀሁ ነው", age: 2 });
+  const POP = [["fx", "FOREX ምንድነው?", 250], ["pa", "PRICE ACTION Strategy", 400], ["ps", "TRADING PSYCHOLOGY", 300], ["smc", "SMC Strategy", 400], ["ict", "ICT Strategy", 450], ["rm", "RISK MANAGEMENT", 300], ["pf", "PROP FIRM CHALLENGE", 350], ["sd", "SUPPLY & DEMAND", 350], ["fe", "FIBONACCI & ELLIOTT WAVE", 350], ["jb", "TRADING JOURNAL & BACKTESTING", 300], ["in", "INDICATORS", 300], ["fa", "FUNDAMENTAL ANALYSIS", 300]];
+  const addB = (id, seller, title, price, cat, o = {}) => { S.books[id] = { id, seller, title, author: o.author || S.users[seller].name, price, category: cat, desc: o.desc || "ይህ መጽሐፍ በBook Store ላይ ለሽያጭ የቀረበ ነው። ክፍያዎ ከተረጋገጠ በኋላ PDFውን ማንበብና ማውረድ ይችላሉ።", cover: o.cover || "", size: 2.1e6 + hash(id) % 1.2e6, chunks: 1, sales: o.sales || 0, featured: !!o.featured, status: "live", createdAt: now - (o.age || 5) * D }; S.chunks[id + "_0"] = { owner: seller, data: pdf }; };
+  POP.forEach(([k, t, p], i) => addB("b_" + k, "pop", t, p, "ፎሬክስ", { author: "Mani Pop", cover: COVERS[k] || "", sales: 40 - i * 3, age: 2 + i, featured: i < 4, desc: `«${t}» — የPOP TRADE Forex Academy መጽሐፍ።\nበአማርኛ፣ በምሳሌዎችና በስዕሎች የተብራራ፤ ከጀማሪ እስከ ፕሮፌሽናል ደረጃ።` }));
+  addB("b_s1", "selam", "የፍቅር ደብዳቤዎች", 120, "ልብወለድ", { sales: 18, age: 3 });
+  addB("b_s2", "selam", "የአዲስ አበባ ትዝታዎች", 150, "ታሪክ", { sales: 9, age: 9 });
+  addB("b_a1", "abel", "Python በአማርኛ", 200, "ቴክኖሎጂ", { sales: 22, age: 1 });
+  addB("b_a2", "abel", "ቢዝነስ ከዜሮ", 180, "ቢዝነስ", { sales: 14, age: 6 });
+  addB("b_a3", "abel", "ጤናማ አመጋገብ", 0, "ጤና", { age: 12 });
+  const fol = (a, b) => S.follows[a + "_" + b] = { from: a, to: b, createdAt: now };
+  [["yonas", "pop"], ["yonas", "abel"], ["selam", "pop"], ["abel", "pop"], ["hana", "pop"], ["pop", "selam"], ["hana", "selam"]].forEach(x => fol(...x));
+  const pur = (buyer, book, status, txn, age) => { const b = S.books[book]; S.purchases[buyer + "_" + book] = { id: buyer + "_" + book, buyer, buyerName: S.users[buyer].name, book, bookTitle: b.title, seller: b.seller, price: b.price, txn, receipt: "", status, createdAt: now - age * D }; };
+  pur("yonas", "b_fx", "approved", "TB8K2L9QX1", 4); pur("yonas", "b_smc", "pending", "TB9M4P2RZ7", 0.1); pur("hana", "b_s1", "pending", "FT2611AB34", 0.3);
+  pur("selam", "b_pa", "approved", "TB1XY77QW0", 6); pur("abel", "b_ict", "approved", "TB55QQ12AA", 1); pur("hana", "b_rm", "approved", "TB77RR0912", 9); pur("abel", "b_s2", "rejected", "XX000", 3);
+  S.vers.hana = { uid: "hana", fullName: "ሃና ግርማ አበበ", phone: "0944 000 000", telegram: "hana_writes", payMethod: "Telebirr", payAccount: "0944 000 000", payName: "ሃና ግርማ", idPhoto: "", sampleChunks: 1, status: "pending", createdAt: now - 0.2 * D };
+  S.chunks["ver_hana_0"] = { owner: "hana", data: pdf };
+  S.vers.pop = { uid: "pop", fullName: "Mani Pop", phone: "0922 000 000", telegram: "poptrade", payMethod: "Telebirr", payAccount: "0922 000 000", payName: "Mani Pop", status: "approved", createdAt: now - 30 * D };
+  S.payouts.p1 = { id: "p1", seller: "pop", amount: 200, note: "የመጀመሪያ ክፍያ", createdAt: now - 2 * D };
+  S.wd = { w1: { id: "w1", seller: "pop", amount: 300, method: "Telebirr", account: "0922 000 000", name: "Mani Pop", status: "pending", createdAt: now - 0.1 * D } };
+  S.notices.n1 = { id: "n1", title: "እንኳን ወደ Book Store በደህና መጡ!", body: "አሁን የራስዎን PDF መጽሐፍ መሸጥ ይችላሉ — «ሽጥ» የሚለውን ይንኩ።", createdAt: now - D };
+  const T = {};
+  const tget = p => p.split("/").reduce((o, k) => o == null ? null : o[k] ?? null, T);
+  const tset = (p, v) => { const ks = p.split("/"), last = ks.pop(); let o = T; for (const k of ks) o = o[k] = o[k] || {}; if (v == null) delete o[last]; else o[last] = v; };
+  const W = ms => new Promise(r => setTimeout(r, ms || 100));
+  const cp = o => o ? JSON.parse(JSON.stringify(o)) : null;
+  const me = () => { if (!cur) return null; const k = Object.keys(S.mail).find(x => S.mail[x] === cur); return { ...cp(S.users[cur]), email: k, login: emailToLogin(k) }; };
+  const deny = () => { const e = new Error("permission_denied"); throw e; };
+  const isA = () => !!(cur && S.admins[cur]);
+  return {
+    demo: true,
+    onAuth(f) { cb = f; f(null); },
+    async signUp(name, login, pw) { await W(); const e = loginToEmail(login); if (!/^\S+@\S+\.\S+$/.test(e) || (!isEmail(login) && normPhone(login).length < 12)) throw { code: "auth/invalid-email" }; if (S.mail[e]) throw { code: "auth/email-already-in-use" }; if (pw.length < 6) throw { code: "auth/weak-password" };
+      const uid = nid("u"); S.users[uid] = { uid, name, handle: handleFrom(e), bio: "", avatar: "", verified: false, seller: false, banned: false, createdAt: Date.now() }; S.priv[uid] = { login: emailToLogin(e), createdAt: Date.now() }; S.pw[e] = pw; S.mail[e] = uid; cur = uid; cb(me()); },
+    async signIn(login, pw) { await W(); const e = loginToEmail(login); if (!S.mail[e] || S.pw[e] !== pw) throw { code: "auth/invalid-credential" }; cur = S.mail[e]; cb(me()); },
+    async signOut() { cur = null; cb(null); },
+    async reset() { await W(); },
+    async isAdmin() { return isA(); },
+    uid: () => cur,
+    async settings() { return { ...DEFAULTS, ...cp(S.settings) }; },
+    async saveSettings(s) { if (!isA()) deny(); S.settings = cp(s); },
+    async notices() { return newest(Object.values(cp(S.notices))); },
+    async addNotice(n) { const id = nid("n"); S.notices[id] = { ...n, id, createdAt: Date.now() }; },
+    async delNotice(id) { delete S.notices[id]; },
+    async user(id) { return cp(S.users[id]); },
+    async users() { return newest(Object.values(cp(S.users))); },
+    async privAll() { return cp(S.priv); },
+    async sellers() { return Object.values(cp(S.users)).filter(u => u.seller && !u.banned); },
+    async saveMe(d) { Object.assign(S.users[cur], d); cb(me()); },
+    async banner(u) { return tget("banners/" + u); },
+    async saveBanner(img) { tset("banners/" + cur, img || null); },
+    async books() { return newest(Object.values(cp(S.books)).filter(b => b.status === "live")); },
+    async book(id) { return cp(S.books[id]); },
+    async booksBy(u) { return newest(Object.values(cp(S.books)).filter(b => b.seller === u)); },
+    async allBooks() { return newest(Object.values(cp(S.books))); },
+    async addBook(meta, b64) { await W(400); if (!S.users[cur].seller) deny(); const id = nid("b"), parts = splitB64(b64);
+      S.books[id] = { ...meta, id, seller: cur, sales: 0, status: "live", chunks: parts.length, createdAt: Date.now() }; parts.forEach((p, i) => { S.chunks[id + "_" + i] = { owner: cur, data: p }; onProgress(Math.round((i + 1) / parts.length * 100)); }); return id; },
+    async setBook(id, d) { Object.assign(S.books[id], d); },
+    async delBook(id) { const b = S.books[id]; for (let i = 0; i < b.chunks; i++) delete S.chunks[id + "_" + i]; delete S.books[id]; },
+    async pdf(parent) { await W(250); let s = "", i = 0; while (S.chunks[parent + "_" + i]) s += S.chunks[parent + "_" + i++].data; if (!s) throw new Error("PDFው አልተገኘም"); return s; },
+    async follow(to) { fol(cur, to); },
+    async unfollow(to) { delete S.follows[cur + "_" + to]; },
+    async following(to) { return !!(cur && S.follows[cur + "_" + to]); },
+    async counts(u) { const f = Object.values(S.follows); return { followers: f.filter(x => x.to === u).length, following: f.filter(x => x.from === u).length }; },
+    async followList(u, dir) { const f = Object.values(S.follows).filter(x => dir === "followers" ? x.to === u : x.from === u); return f.map(x => cp(S.users[dir === "followers" ? x.from : x.to])).filter(Boolean); },
+    async myFollowing() { return Object.values(S.follows).filter(x => x.from === cur).map(x => x.to); },
+    async allFollows() { return Object.values(cp(S.follows)); },
+    async buy(b, txn, receipt) { await W(300); const id = cur + "_" + b.id; S.purchases[id] = { id, buyer: cur, buyerName: S.users[cur].name, book: b.id, bookTitle: b.title, seller: b.seller, price: b.price, txn, receipt, status: "pending", createdAt: Date.now() }; },
+    async purchase(bid) { return cp(S.purchases[cur + "_" + bid]); },
+    async myPurchases() { return newest(Object.values(cp(S.purchases)).filter(p => p.buyer === cur)); },
+    async sales(u) { return newest(Object.values(cp(S.purchases)).filter(p => p.seller === u)); },
+    async verify(d, b64) { await W(400); splitB64(b64).forEach((p, i) => S.chunks["ver_" + cur + "_" + i] = { owner: cur, data: p }); S.vers[cur] = { ...d, uid: cur, sampleChunks: splitB64(b64).length, status: "pending", createdAt: Date.now() }; },
+    async myVer() { return cp(S.vers[cur]); },
+    async vers() { return newest(Object.values(cp(S.vers))); },
+    async setVer(u, status, note) { Object.assign(S.vers[u], { status, note: note || "", reviewedAt: Date.now() }); S.users[u].seller = status === "approved"; },
+    async purchasesAll() { return newest(Object.values(cp(S.purchases))); },
+    async setPurchase(p, status) { const o = S.purchases[p.id]; if (status === "approved" && o.status !== "approved" && S.books[o.book]) S.books[o.book].sales++; o.status = status; o.reviewedAt = Date.now(); },
+    async setUser(u, d) { Object.assign(S.users[u], d); },
+    async payouts(u) { return newest(Object.values(cp(S.payouts)).filter(p => !u || p.seller === u)); },
+    async addPayout(seller, amount, note) { const id = nid("p"); S.payouts[id] = { id, seller, amount, note, createdAt: Date.now() }; },
+    async myWithdrawals() { return newest(Object.values(cp(S.wd)).filter(w => w.seller === cur)); },
+    async requestWithdraw(d) { const id = nid("w"); S.wd[id] = { ...d, id, seller: cur, status: "pending", createdAt: Date.now() }; },
+    async withdrawals() { return newest(Object.values(cp(S.wd))); },
+    async setWithdraw(id, status, note) { Object.assign(S.wd[id], { status, note: note || "", reviewedAt: Date.now() }); },
+    async outbox(kind, d) { if (cur) tset("tgOutbox/" + nid("o"), { kind, by: cur, ...d, ts: Date.now() }); },
+    async myTg() { return tget("tgUsers/" + cur); },
+    async unlinkTg() { tset("tgUsers/" + cur, null); },
+    async tgLink(code, d) { tset("tgLink/" + code, { ...d, uid: cur, ts: Date.now() }); },
+    raw: { get: async p => cp(tget(p)), getStrict: async p => cp(tget(p)), set: async (p, v) => tset(p, cp(v)), del: async p => tset(p, null) },
+    async health() { return [["መግቢያ", !!cur, ""], ["admins/" + cur + " = true", isA(), ""], ["settings ማንበብ", true, ""], ["purchases ማንበብ (Admin)", isA(), ""]]; }
+  };
+}
+
+/* ================================================================
+   FIREBASE (Realtime Database)
+   ================================================================ */
+async function fireAPI() {
+  const B = "https://www.gstatic.com/firebasejs/10.12.2/";
+  const [{ initializeApp }, A, R] = await Promise.all([import(B + "firebase-app.js"), import(B + "firebase-auth.js"), import(B + "firebase-database.js")]);
+  const app = initializeApp(CONFIG.firebase), auth = A.getAuth(app), db = R.getDatabase(app);
+  const { ref, get, set, update, remove, query, orderByChild, equalTo, push, increment } = R;
+  const r = p => ref(db, p);
+  const val = async p => { try { const s = await get(r(p)); return s.exists() ? s.val() : null; } catch (e) { return null; } };
+  const list = async q => { const s = await get(q), o = []; s.forEach(c => { o.push({ ...c.val(), id: c.key }); }); return o; };
+  const by = (p, k, v) => query(r(p), orderByChild(k), equalTo(v));
+  const uid = () => auth.currentUser && auth.currentUser.uid;
+  const withUid = a => a.map(u => ({ ...u, uid: u.uid || u.id }));
+  let cb = () => {}, pendingName = "";
+  // የTelegram ማሳወቂያ ሰርቨሩን (api/tg.js) ወዲያው እንዲልክ ያነቃዋል
+  const kick = () => { if (location.protocol === "https:") fetch("/api/tg", { method: "POST", keepalive: true }).catch(() => {}); };
+  async function putChunks(parent, kind, b64) {
+    const parts = splitB64(b64);
+    if (await val("pdfMeta/" + parent)) { try { await remove(r("pdfs/" + parent)); } catch (e) {} }
+    await set(r("pdfMeta/" + parent), { owner: uid(), kind, n: parts.length });
+    for (let i = 0; i < parts.length; i++) { await set(r("pdfs/" + parent + "/" + i), parts[i]); onProgress(Math.round((i + 1) / parts.length * 100)); }
+    return parts.length;
+  }
+  async function profile(u) {
+    let p = await val("users/" + u.uid);
+    const login = emailToLogin(u.email);
+    if (!p) {
+      p = { uid: u.uid, name: pendingName || u.displayName || (isEmail(login) ? login.split("@")[0] : "User " + login.slice(-4)), handle: handleFrom(u.email || "user"), bio: "", avatar: "", verified: false, seller: false, banned: false, createdAt: Date.now() };
+      try { await set(r("users/" + u.uid), p); await set(r("private/" + u.uid), { login, createdAt: Date.now() }); await set(push(r("tgOutbox")), { kind: "signup", by: u.uid, ts: Date.now() }); kick(); } catch (e) { console.error(e); }
+    }
+    pendingName = "";
+    return { ...p, uid: u.uid, email: u.email || "", login };
+  }
+  return {
+    onAuth(f) { cb = f; A.onAuthStateChanged(auth, async u => f(u ? await profile(u) : null)); },
+    async signUp(name, login, pw) { pendingName = name; const c = await A.createUserWithEmailAndPassword(auth, loginToEmail(login), pw); try { await A.updateProfile(c.user, { displayName: name }); } catch (e) {} },
+    signIn: (login, pw) => A.signInWithEmailAndPassword(auth, loginToEmail(login), pw),
+    signOut: () => A.signOut(auth),
+    reset: login => A.sendPasswordResetEmail(auth, loginToEmail(login)),
+    isAdmin: async () => !!(uid() && await val("admins/" + uid()) === true),
+    uid,
+    settings: async () => ({ ...DEFAULTS, ...(await val("settings") || {}) }),
+    saveSettings: s => set(r("settings"), s),
+    notices: async () => newest(await list(r("notices"))),
+    addNotice: n => set(push(r("notices")), { ...n, createdAt: Date.now() }),
+    delNotice: id => remove(r("notices/" + id)),
+    async user(id) { const u = await val("users/" + id); return u ? { ...u, uid: id } : null; },
+    users: async () => newest(withUid(await list(r("users")))),
+    privAll: async () => (await val("private")) || {},
+    sellers: async () => withUid(await list(by("users", "seller", true))).filter(u => !u.banned),
+    async saveMe(x) { await update(r("users/" + uid()), x); cb(await profile(auth.currentUser)); },
+    banner: u => val("banners/" + u),
+    saveBanner: img => img ? set(r("banners/" + uid()), img) : remove(r("banners/" + uid())),
+    books: async () => newest(await list(by("books", "status", "live"))),
+    async book(id) { const b = await val("books/" + id); return b ? { ...b, id } : null; },
+    booksBy: async u => newest(await list(by("books", "seller", u))),
+    allBooks: async () => newest(await list(r("books"))),
+    async addBook(meta, b64) {
+      const k = push(r("books")).key, n = Math.ceil(b64.length / CH);
+      await set(r("books/" + k), { ...meta, seller: uid(), sales: 0, status: "live", chunks: n, createdAt: Date.now() });
+      try { await putChunks(k, "book", b64); } catch (e) { try { await remove(r("books/" + k)); } catch (x) {} throw e; }
+      return k;
+    },
+    setBook: (id, x) => update(r("books/" + id), x),
+    async delBook(id) { try { await remove(r("pdfs/" + id)); await remove(r("pdfMeta/" + id)); } catch (e) {} await remove(r("books/" + id)); },
+    async pdf(parent) { const s = await get(r("pdfs/" + parent)); if (!s.exists()) throw new Error("PDFው አልተገኘም"); const o = s.val(); return (Array.isArray(o) ? o : Object.keys(o).sort((a, b) => a - b).map(k => o[k])).join(""); },
+    follow: to => set(r("follows/" + uid() + "_" + to), { from: uid(), to, createdAt: Date.now() }),
+    unfollow: to => remove(r("follows/" + uid() + "_" + to)),
+    following: async to => !!(uid() && await val("follows/" + uid() + "_" + to)),
+    async counts(u) { const [a, b] = await Promise.all([get(by("follows", "to", u)), get(by("follows", "from", u))]); return { followers: a.size, following: b.size }; },
+    async followList(u, dir) { const rows = await list(by("follows", dir === "followers" ? "to" : "from", u)); return (await Promise.all(rows.map(x => val("users/" + (dir === "followers" ? x.from : x.to)).then(v => v && { ...v, uid: dir === "followers" ? x.from : x.to })))).filter(Boolean); },
+    myFollowing: async () => uid() ? (await list(by("follows", "from", uid()))).map(x => x.to) : [],
+    allFollows: () => list(r("follows")),
+    buy: (b, txn, receipt, name) => set(r("purchases/" + uid() + "_" + b.id), { buyer: uid(), buyerName: name || "", book: b.id, bookTitle: b.title, seller: b.seller, price: Number(b.price), txn, receipt, status: "pending", createdAt: Date.now() }),
+    async purchase(bid) { if (!uid()) return null; const p = await val("purchases/" + uid() + "_" + bid); return p ? { ...p, id: uid() + "_" + bid } : null; },
+    myPurchases: async () => newest(await list(by("purchases", "buyer", uid()))),
+    sales: async u => newest(await list(by("purchases", "seller", u))),
+    async verify(x, b64) { const n = await putChunks("ver_" + uid(), "sample", b64); await set(r("verifications/" + uid()), { ...x, uid: uid(), sampleChunks: n, status: "pending", createdAt: Date.now() }); },
+    myVer: () => val("verifications/" + uid()),
+    vers: async () => newest(await list(r("verifications"))),
+    async setVer(u, status, note) { await update(r("verifications/" + u), { status, note: note || "", reviewedAt: Date.now() }); await update(r("users/" + u), { seller: status === "approved" }); },
+    purchasesAll: async () => newest(await list(r("purchases"))),
+    async setPurchase(p, status) { await update(r("purchases/" + p.id), { status, reviewedAt: Date.now() }); if (status === "approved" && p.status !== "approved") try { await update(r("books/" + p.book), { sales: increment(1) }); } catch (e) {} },
+    setUser: (u, x) => update(r("users/" + u), x),
+    payouts: async u => newest(await list(u ? by("payouts", "seller", u) : r("payouts"))),
+    addPayout: (seller, amount, note) => set(push(r("payouts")), { seller, amount, note, createdAt: Date.now() }),
+    myWithdrawals: async () => newest(await list(by("withdrawals", "seller", uid()))),
+    requestWithdraw: d => set(push(r("withdrawals")), { ...d, seller: uid(), status: "pending", createdAt: Date.now() }),
+    withdrawals: async () => newest(await list(r("withdrawals"))),
+    setWithdraw: (id, status, note) => update(r("withdrawals/" + id), { status, note: note || "", reviewedAt: Date.now() }),
+    async outbox(kind, d) { try { if (uid()) { await set(push(r("tgOutbox")), { kind, by: uid(), ...(d || {}), ts: Date.now() }); kick(); } } catch (e) {} },
+    myTg: () => val("tgUsers/" + uid()),
+    unlinkTg: () => remove(r("tgUsers/" + uid())),
+    tgLink: (code, d) => set(r("tgLink/" + code), { ...d, uid: uid(), ts: Date.now() }),
+    raw: { get: p => val(p), getStrict: async p => { const s = await get(r(p)); return s.exists() ? s.val() : null; }, set: (p, v) => set(r(p), v), del: p => remove(r(p)) },
+    async health() {
+      const out = [], t = async (name, fn, fix) => { try { const v = await fn(); out.push([name, v !== false, v === false ? fix : ""]); } catch (e) { out.push([name, false, fix + " (" + (e.code || e.message) + ")"]); } };
+      await t("መግቢያ (Login)", () => !!uid(), "ይግቡ");
+      await t("admins/" + uid() + " = true", async () => (await get(r("admins/" + uid()))).val() === true, "Realtime Database → Data → admins ስር ይህን UID ጨምረው እሴቱን true ያድርጉ");
+      await t("settings ማንበብ", async () => { await get(r("settings")); }, "Rules አልተለጠፉም");
+      await t("users ማንበብ", async () => { await get(query(r("users"), orderByChild("seller"), equalTo(true))); }, "Rules ይለጥፉ (.indexOn seller)");
+      await t("Telegram secrets ማንበብ (Admin)", async () => { await get(r("secrets")); }, "አዲሶቹን Rules ይለጥፉ");
+      await t("purchases ማንበብ (Admin)", async () => { await get(r("purchases")); }, "Rules ወይም admins ያረጋግጡ");
+      await t("verifications ማንበብ (Admin)", async () => { await get(r("verifications")); }, "Rules ወይም admins ያረጋግጡ");
+      await t("settings መጻፍ (Admin)", async () => { const s = await val("settings"); await set(r("settings"), s || DEFAULTS); }, "Rules ወይም admins ያረጋግጡ");
+      return out;
+    }
+  };
+}
+async function startAPI(covers) {
+  if (DEMO) return demoAPI(covers);
+  return await fireAPI();
+}
+
+/* ================================================================
+   DATABASE RULES (Realtime Database → Rules ላይ ይለጠፋል)
+   ================================================================ */
+function buildRules() {
+  const ADMIN = "(auth != null && root.child('admins/' + auth.uid).val() === true)";
+  return JSON.stringify({ rules: {
+    admins: { $uid: { ".read": "auth != null && auth.uid === $uid", ".write": false } },
+    settings: { ".read": true, ".write": ADMIN },
+    notices: { ".read": true, ".write": ADMIN },
+    secrets: { ".read": ADMIN, ".write": ADMIN },
+    tgOwners: { ".read": ADMIN, ".write": ADMIN },
+    tgUsers: { ".read": ADMIN, $uid: { ".read": "auth != null && auth.uid === $uid", ".write": `${ADMIN} || (auth != null && auth.uid === $uid && !newData.exists())` } },
+    tgLink: { ".read": ADMIN, $code: { ".write": `${ADMIN} || (auth != null && !data.exists() && newData.child('uid').val() === auth.uid && !newData.child('role').exists())` } },
+    tgOutbox: { ".read": ADMIN, $id: { ".write": `${ADMIN} || (auth != null && !data.exists() && newData.child('by').val() === auth.uid && newData.child('kind').isString())` } },
+    users: { ".read": true, ".indexOn": ["seller", "verified"], $uid: { ".write": `${ADMIN} || (auth != null && auth.uid === $uid && ((!data.exists() && newData.child('verified').val() === false && newData.child('seller').val() === false && newData.child('banned').val() === false) || (data.exists() && newData.exists() && newData.child('verified').val() === data.child('verified').val() && newData.child('seller').val() === data.child('seller').val() && newData.child('banned').val() === data.child('banned').val())))` } },
+    banners: { ".read": true, $uid: { ".write": `${ADMIN} || (auth != null && auth.uid === $uid && (!newData.exists() || (newData.isString() && newData.val().length < 700000)))` } },
+    private: { ".read": ADMIN, $uid: { ".read": "auth != null && auth.uid === $uid", ".write": `${ADMIN} || (auth != null && auth.uid === $uid)` } },
+    verifications: { ".read": ADMIN, $uid: { ".read": "auth != null && auth.uid === $uid", ".write": `${ADMIN} || (auth != null && auth.uid === $uid && newData.child('status').val() === 'pending')` } },
+    books: { ".read": true, ".indexOn": ["seller", "status"], $id: { ".write": `${ADMIN} || (auth != null && ((!data.exists() && newData.child('seller').val() === auth.uid && root.child('users/' + auth.uid + '/seller').val() === true && root.child('users/' + auth.uid + '/banned').val() !== true && newData.child('sales').val() === 0 && newData.child('status').val() === 'live' && !newData.child('featured').exists()) || (data.exists() && data.child('seller').val() === auth.uid && (!newData.exists() || (newData.child('seller').val() === auth.uid && newData.child('sales').val() === data.child('sales').val() && newData.child('status').val() === data.child('status').val())))))` } },
+    pdfMeta: { $p: { ".read": "auth != null", ".write": `${ADMIN} || (auth != null && (!data.exists() || data.child('owner').val() === auth.uid) && (!newData.exists() || newData.child('owner').val() === auth.uid))` } },
+    pdfs: { $p: { ".read": `${ADMIN} || (auth != null && root.child('pdfMeta/' + $p + '/owner').val() === auth.uid) || root.child('books/' + $p + '/price').val() === 0 || (auth != null && root.child('purchases/' + auth.uid + '_' + $p + '/status').val() === 'approved')`, ".write": `${ADMIN} || (auth != null && root.child('pdfMeta/' + $p + '/owner').val() === auth.uid)` } },
+    purchases: { ".read": `${ADMIN} || (auth != null && (query.orderByChild === 'buyer' || query.orderByChild === 'seller') && query.equalTo === auth.uid)`, ".indexOn": ["buyer", "seller", "status"], $id: { ".read": "auth != null && (data.child('buyer').val() === auth.uid || data.child('seller').val() === auth.uid)", ".write": `${ADMIN} || (auth != null && $id === auth.uid + '_' + newData.child('book').val() && newData.child('buyer').val() === auth.uid && newData.child('status').val() === 'pending' && (!data.exists() || data.child('status').val() === 'rejected'))` } },
+    follows: { ".read": true, ".indexOn": ["from", "to"], $id: { ".write": "auth != null && ((!data.exists() && $id === auth.uid + '_' + newData.child('to').val() && newData.child('from').val() === auth.uid && newData.child('to').val() !== auth.uid) || (data.exists() && !newData.exists() && data.child('from').val() === auth.uid))" } },
+    withdrawals: { ".read": `${ADMIN} || (auth != null && query.orderByChild === 'seller' && query.equalTo === auth.uid)`, ".indexOn": ["seller", "status"], $id: { ".read": "auth != null && data.child('seller').val() === auth.uid", ".write": `${ADMIN} || (auth != null && !data.exists() && newData.child('seller').val() === auth.uid && newData.child('status').val() === 'pending' && newData.child('amount').isNumber() && newData.child('amount').val() > 0)` } },
+    payouts: { ".read": `${ADMIN} || (auth != null && query.orderByChild === 'seller' && query.equalTo === auth.uid)`, ".indexOn": ["seller"], $id: { ".write": ADMIN } }
+  } }, null, 2);
+}
+
+/* ================== LANGUAGE (አማርኛ / English) ================== */
+const LANG = localStorage.getItem("bs_lang") === "en" ? "en" : "am";
+document.documentElement.lang = LANG;
+const EN = {
+  // nav & common
+  "መነሻ": "Home", "ፈልግ": "Search", "ሽጥ": "Sell", "እኔ": "Me", "ግባ": "Sign in", "ውጣ": "Sign out", "ዲሞ": "Demo", "ኮፒ": "Copy", "ዝጋ": "Close",
+  "ነጻ": "Free", "ሁሉም": "All", "ሰርዝ": "Delete", "ተመለስ": "Back", "ተከተል": "Follow", "እየተከተሉ ነው": "Following", "አስተካክል": "Edit", "አስቀምጥ": "Save",
+  "አንብብ": "Read", "እንደገና": "Retry", "አገናኝ": "Connect", "አቋርጥ": "Disconnect", "ተቋርጧል": "Disconnected", "ተሰርዟል": "Deleted", "ወጥተዋል": "Signed out",
+  "መጽሐፍት": "Books", "የኔ መጽሐፍት": "My books", "ደራሲዎች": "Authors", "ተከታዮች": "Followers", "ይከተላል": "Following", "ሽያጮች": "Sales", "ሽያጭ": "Sales",
+  "ፎሬክስ": "Forex", "ቢዝነስ": "Business", "ልብወለድ": "Fiction", "ትምህርት": "Education", "ሃይማኖት": "Religion", "ጤና": "Health", "ቴክኖሎጂ": "Technology", "ታሪክ": "History", "ግጥም": "Poetry", "ሌሎች": "Others", "ሌላ": "Other",
+  "ተመራጭ": "Featured", "አሁን": "just now", "ገዢ": "Buyer",
+  // header / footer
+  "የዲጂታል መጽሐፍት ገበያ": "Digital book marketplace", "መጽሐፍ ወይም ደራሲ ይፈልጉ…": "Search books or authors…",
+  "የኢትዮጵያ የዲጂታል መጽሐፍት ገበያ": "Ethiopia's digital book marketplace", "— መብቱ በሕግ የተጠበቀ ነው።": "— All rights reserved.",
+  // hero / home
+  "ለኢትዮጵያ ደራሲያንና አንባቢያን": "For Ethiopian authors & readers", "ዕውቀትን ያንብቡ።": "Read knowledge.", "ዕውቀትዎን ይሽጡ።": "Sell your knowledge.",
+  "Book Store ደራሲዎች PDF መጽሐፋቸውን በቀጥታ ለአንባቢ የሚሸጡበት፣ አንባቢዎችም የሚወዷቸውን ደራሲዎች የሚከተሉበት የዲጂታል መጽሐፍ ገበያ ነው።": "Book Store is a digital marketplace where authors sell their PDF books directly to readers — and readers follow the authors they love.",
+  "መጽሐፍ፣ ደራሲ ወይም ርዕስ ይፈልጉ…": "Search for a book, author or title…",
+  "ማንነታቸው የተረጋገጠ ሻጮች": "Identity-verified sellers", "እያንዳንዱ ሻጭ ማንነቱ ተረጋግጦ ነው የሚሸጠው": "Every seller is ID-checked before selling",
+  "የተረጋገጡ ደራሲዎች": "Verified authors", "እያንዳንዱ ሻጭ ከመሸጡ በፊት በመታወቂያ ይረጋገጣል": "Every seller is ID-verified before selling",
+  "በቴሌብርና በባንክ ይክፈሉ": "Pay with telebirr or bank", "ክፍያዎ ሲረጋገጥ መጽሐፉ ወዲያው ይከፈታል": "Your book unlocks as soon as payment is confirmed",
+  "ደህንነቱ የተጠበቀ PDF": "Secure PDF", "የገዙት መጽሐፍ ሁልጊዜ «የኔ መጽሐፍት» ውስጥ ይቀመጣል": "Your purchases stay in “My books” forever",
+  "ተመራጭ መጽሐፍት": "Featured books", "በBook Store ቡድን የተመረጡ": "Hand-picked by the Book Store team",
+  "ታዋቂ ደራሲዎች": "Popular authors", "ይከተሏቸው — አዲስ መጽሐፍ ሲያወጡ ቀድመው ይመልከቱ": "Follow them — be first to see new releases",
+  "በብዛት የተሸጡ": "Best sellers", "አንባቢዎች የመረጧቸው": "Chosen by readers", "ሁሉም መጽሐፍት": "All books", "ከሚከተሏቸው ደራሲዎች": "From authors you follow",
+  "ለእርስዎ": "For you", "የምከተላቸው": "Following", "የሚከተሏቸውን ለማየት ይግቡ": "Sign in to see who you follow",
+  "እስካሁን ማንንም አልተከተሉም": "You aren't following anyone yet", "ከላይ ካሉት ደራሲዎች ይከተሉ": "Follow some of the authors above",
+  "እስካሁን መጽሐፍ የለም": "No books yet", "በቅርቡ አዳዲስ መጽሐፍት ይጨመራሉ": "New books are coming soon",
+  "መጽሐፍ ጽፈዋል?": "Written a book?", "ዛሬውኑ ይሽጡት።": "Sell it today.",
+  "አካውንት ይክፈቱ፣ ማንነትዎን ያረጋግጡ፣ PDFዎን ይጫኑ። ክፍያውን እኛ እንቀበላለን፤ ድርሻዎን ወደ ሂሳብዎ እንልካለን።": "Open an account, verify your identity and upload your PDF. We collect the payment and send your share to your account.",
+  "መሸጥ ጀምር": "Start selling", "ይመዝገቡ": "Sign up", "በስልክ ቁጥር ወይም በemail በነጻ": "Free, with phone number or email",
+  "ይረጋገጡ": "Get verified", "መታወቂያና ናሙና መጽሐፍ ይላኩ": "Send your ID and a sample book", "ይሽጡ": "Sell",
+  "MB PDF ይጫኑ፤ ከሽያጩ": "MB PDF; you keep", "% የእርስዎ ነው": "% of each sale", "እስከ": "Up to",
+  // book page
+  "ደራሲ:": "Author:", "ቅርጸት": "Format", "የወጣው": "Published", "ስለ መጽሐፉ": "About this book", "መግለጫ አልተጻፈም።": "No description.",
+  "ዋጋ": "Price", "አሁን ይግዙ": "Buy now", "በነጻ ያንብቡ": "Read for free", "PDFውን ክፈት": "Open PDF", "አንብብ / አውርድ": "Read / Download",
+  "ይህ የራስዎ መጽሐፍ ነው": "This is your own book", "Owner — ሙሉ መዳረሻ": "Owner — full access", "✓ ይህን መጽሐፍ ገዝተዋል": "✓ You own this book",
+  "ክፍያዎ እየተረጋገጠ ነው። ሲረጋገጥ መጽሐፉ «የኔ መጽሐፍት» ውስጥ ይከፈታል።": "Your payment is being verified. Once confirmed, the book unlocks in “My books”.",
+  "ክፍያው አልተረጋገጠም። ትክክለኛውን መረጃ እንደገና ይላኩ።": "Payment could not be verified. Please resend the correct details.",
+  "እንደገና ይላኩ": "Send again", "ይህ መጽሐፍ ታግዷል": "This book is blocked", "መጽሐፉ አልተገኘም": "Book not found",
+  "ክፍያዎ በBook Store በኩል ይያዛል፤ መጽሐፉ ካልደረሰዎት ገንዘብዎ ይመለሳል።": "Your payment is held by Book Store — if you don't get the book, you get your money back.",
+  "ተጨማሪ ከ": "More from ", "ሁሉንም ይመልከቱ →": "See all →", "ተሽጧል": "sold",
+  // profile
+  "ተጠቃሚው አልተገኘም": "User not found", "ታግዷል": "Blocked", "መጽሐፍ መሸጥ ይፈልጋሉ?": "Want to sell books?", "አካውንትዎን ያረጋግጡ →": "Verify your account →",
+  "Telegram ማሳወቂያ ተገናኝቷል": "Telegram notifications connected", "Telegram ማሳወቂያ": "Telegram notifications",
+  "ክፍያ፣ ሽያጭና አዳዲስ መጽሐፍት ወደ Telegram ይላካሉ": "Payments, sales and new books are sent to Telegram",
+  "ክፍያዎ ሲረጋገጥ፣ መጽሐፍ ሲሸጡ ወይም የሚከተሉት ደራሲ አዲስ መጽሐፍ ሲያወጣ በTelegram ይነገርዎታል": "Get a Telegram message when your payment is confirmed, you make a sale, or an author you follow publishes",
+  "Telegram ላይ «Start» ይጫኑ": "Tap “Start” in Telegram", "Telegram ክፈት": "Open Telegram",
+  "Telegram ተከፍቶ «Start» ሲጫኑ አካውንትዎ ይገናኛል። ማረጋገጫ መልዕክት በጥቂት ደቂቃዎች ውስጥ ይደርስዎታል።": "Open Telegram and tap “Start” to link your account. You'll get a confirmation message within a few minutes.",
+  "የTelegram ማሳወቂያ ይቋረጥ?": "Disconnect Telegram notifications?",
+  "ሽፋኑን ቀይር": "Change cover", "የሽፋን ፎቶ አስገባ": "Add cover photo", "የሽፋን ፎቶ": "Cover photo", "ምስል ይምረጡ": "Choose an image", "ሽፋኑን አስወግድ": "Remove cover",
+  "ከፕሮፋይል ፎቶዎ በላይ የሚታይ ትልቅ ምስል — ልክ እንደ YouTube። ሰፊ (አግድም) ምስል ይምረጡ፤ የሚመከረው 1500 × 500።": "A wide image shown above your profile photo — just like YouTube. Recommended size 1500 × 500.",
+  "✓ የሽፋን ፎቶ ተቀምጧል": "✓ Cover photo saved", "ሽፋኑ ተወግዷል": "Cover removed",
+  "+ ተከተል": "+ Follow", "✓ እየተከተሉ": "✓ Following", "ግዛ": "Buy", "የራስዎ": "Yours", "በመጠበቅ": "Pending",
+  "ገቢዬ / ወጪ ጠይቅ": "My earnings / Withdraw", "ገቢዬ": "My earnings", "የሸጡትን ገንዘብ ይመልከቱ፣ ወጪ ይጠይቁ": "See what you've earned and request a withdrawal",
+  "← የሻጭ ዳሽቦርድ": "← Seller dashboard", "ለማውጣት ዝግጁ": "Available to withdraw", "ከእያንዳንዱ ሽያጭ": "You keep", "% የእርስዎ ነው": "% of every sale",
+  "ዝቅተኛው ወጪ": "Minimum withdrawal", "ወጪ ጠይቅ": "Withdraw", "ጠቅላላ ሽያጭ": "Total sales", "የወጣ (የተከፈለዎት)": "Withdrawn (paid)", "በሂደት ላይ ያለ ወጪ": "Pending withdrawals",
+  "ገቢ በመጽሐፍ": "Earnings by book", "ብር ጠቅላላ": "ETB total", "ገና የተረጋገጠ ሽያጭ የለም": "No confirmed sales yet", "እንቅስቃሴ": "Activity", "ተሸጠ": "sold",
+  "ወደ ሂሳብዎ ተልኳል": "Sent to your account", "ገና እንቅስቃሴ የለም": "No activity yet", "የወጪ ጥያቄዎች": "Withdrawal requests", "በሂደት ላይ": "Processing", "ተከፍሏል": "Paid",
+  "ገና ወጪ አልጠየቁም": "No withdrawals yet", "የወጪ ጥያቄ ብዙውን ጊዜ በ24–48 ሰዓት ውስጥ ይከፈላል። ሲከፈል በTelegram ይነገርዎታል።": "Withdrawals are usually paid within 24–48 hours. You'll be notified on Telegram.",
+  "ወጪ ይጠይቁ": "Request a withdrawal", "መጠን (ብር": "Amount (ETB", "ጥያቄውን ላክ": "Send request", "ትክክለኛ መጠን ያስገቡ": "Enter a valid amount", "✓ የወጪ ጥያቄዎ ተልኳል": "✓ Withdrawal request sent",
+  "ገቢዎን ለማየት ይግቡ": "Sign in to see your earnings", "ገቢ የሚታየው ለሻጮች ነው": "Earnings are for sellers", "ሻጭ ይሁኑ": "Become a seller",
+  "በስልክዎ ላይ ይጫኑት — ፈጣን፣ ከሙሉ ስክሪን ጋር፣ ያለ አሳሽ።": "Install it on your phone — fast, full-screen, no browser bar.", "App ጫን": "Install app", "APK አውርድ": "Download APK",
+  "Book Store App ይጫኑ": "Install the Book Store app", "በiPhone/iPad ላይ፦": "On iPhone/iPad:", "በAndroid ላይ (Chrome)፦": "On Android (Chrome):", "✓ App ተጭኗል": "✓ App installed",
+  // sell
+  "መጽሐፍ ለመሸጥ ይግቡ": "Sign in to sell books", "አካውንትዎ ታግዷል": "Your account is blocked", "ለበለጠ መረጃ Book Storeን ያነጋግሩ": "Contact Book Store for more information",
+  "ማረጋገጫዎ በግምገማ ላይ ነው": "Your verification is under review", "ቡድናችን ማንነትዎን ሲያረጋግጥ መጽሐፍ መጫን ይችላሉ። (የላኩት": "You can upload books once our team verifies your identity. (Sent",
+  "ሻጭ ይሁኑ": "Become a seller", "መጽሐፍ ከመሸጥዎ በፊት ማንነትዎን እናረጋግጣለን — ይህ ገዢዎችን ከአጭበርባሪዎች ይጠብቃል።": "We verify your identity before you sell — this protects buyers from fraud.",
+  "ያለፈው ጥያቄዎ ውድቅ ሆኗል": "Your previous request was rejected", "። አስተካክለው እንደገና ይላኩ።": ". Please correct it and resend.",
+  "ሙሉ ስም (በመታወቂያው ላይ እንዳለው": "Full name (as on your ID", "ስልክ ቁጥር": "Phone number", "Telegram username": "Telegram username",
+  "የመታወቂያ ፎቶ": "ID photo", "የቀበሌ/ብሔራዊ መታወቂያ፣ መንጃ ፈቃድ ወይም ፓስፖርት — ስምና ፎቶ በግልጽ የሚታይ": "Kebele/national ID, driver's licence or passport — name and photo clearly visible",
+  "የክፍያ መቀበያ": "Payout method", "የሂሳብ / ስልክ ቁጥር": "Account / phone number", "የሂሳቡ ባለቤት ስም": "Account holder name",
+  "ናሙና መጽሐፍ (PDF": "Sample book (PDF", "የመጽሐፍዎን ጥራት ለማየት — ከ": "So we can check quality — max ", "MB መብለጥ የለበትም": "MB",
+  "የምሸጣቸው መጽሐፍት የራሴ ወይም የመሸጥ ሕጋዊ መብት ያለኝ መሆናቸውን አረጋግጣለሁ።": "I confirm the books I sell are my own or I have the legal right to sell them.",
+  "ለማረጋገጫ ላክ": "Submit for verification", "እንዴት ይሰራል?": "How it works", "ይህን ቅጽ ይሙሉና ይላኩ": "Fill in and submit this form",
+  "ቡድናችን ብዙውን ጊዜ በ24 ሰዓት ውስጥ ያረጋግጣል": "Our team usually verifies within 24 hours", "PDF መጽሐፍዎን (እስከ": "Upload your PDF book (up to", "MB) ይጫኑ": "MB)",
+  "ገዢዎች ለBook Store ይከፍላሉ፤ ከ": "Buyers pay Book Store; after the ", "% ኮሚሽን በኋላ ቀሪው ወደ ሂሳብዎ ይላካል": "% commission the rest is sent to you",
+  "መታወቂያዎና የሂሳብ መረጃዎ ለBook Store ቡድን ብቻ ነው የሚታየው።": "Your ID and account details are visible only to the Book Store team.",
+  "የሻጭ ዳሽቦርድ": "Seller dashboard", "እንኳን ደህና መጡ፣": "Welcome,", "ያልተከፈለዎት": "Owed to you", "የተሸጡ": "Sold", "የእርስዎ ድርሻ": "Your share", "የተከፈለዎት": "Paid to you",
+  "በሽያጭ ላይ": "On sale", "እስካሁን መጽሐፍ አልጫኑም": "You haven't uploaded a book yet", "በቀኝ በኩል ያለውን ቅጽ ተጠቅመው የመጀመሪያ መጽሐፍዎን ይጫኑ": "Use the form to upload your first book",
+  "የቅርብ ሽያጮች": "Recent sales", "በመጠበቅ ላይ": "Pending", "ተረጋግጧል": "Confirmed", "ውድቅ": "Rejected",
+  "አዲስ መጽሐፍ ጫን": "Upload a new book", "የመጽሐፉ ርዕስ": "Book title", "ደራሲ": "Author", "ምድብ": "Category", "ዋጋ (ብር": "Price (ETB",
+  "ዋጋውን 0 ካደረጉ መጽሐፉ ነጻ ይሆናል": "Set the price to 0 to make the book free", "መጽሐፉ ስለምን ነው? ለማን ይጠቅማል?": "What is the book about? Who is it for?",
+  "የሽፋን ፎቶ": "Cover image", "ካላስገቡ በራሱ ይዘጋጃል": "Generated automatically if empty", "የPDF ፋይል": "PDF file", "ከፍተኛው": "Max",
+  "መጽሐፉን አትም": "Publish book", "እየተዘጋጀ ነው…": "Preparing…", "እየተጫነ ነው…": "Uploading…", "በመጫን ላይ…": "Uploading…", "በመላክ ላይ…": "Sending…",
+  "✓ መጽሐፉ ታትሟል!": "✓ Book published!", "✓ ተልኳል! በቅርቡ እናረጋግጣለን": "✓ Sent! We'll verify you soon", "ይህን መጽሐፍ በእርግጥ ልሰርዘው?": "Delete this book permanently?",
+  "MB — ተቀባይነት አለው": "MB — accepted",
+  // library
+  "የገዟቸውን መጽሐፍት ለማየት ይግቡ": "Sign in to see your books", "በመረጋገጥ ላይ": "Verifying", "ተከፍቷል": "Unlocked", "ውድቅ ሆኗል": "Rejected",
+  "እስካሁን መጽሐፍ አልገዙም": "You haven't bought any books yet", "መጽሐፍት ይመልከቱ": "Browse books",
+  "ክፍያ ከላኩ በኋላ ማረጋገጫው ብዙውን ጊዜ ጥቂት ሰዓታት ይወስዳል።": "After you pay, confirmation usually takes a few hours.", "ለጥያቄ": "Questions",
+  // search
+  "መጽሐፍ፣ ደራሲ ወይም ሻጭ ይፈልጉ…": "Search books, authors or sellers…", "ውጤቶች": "results", "ምንም አልተገኘም": "Nothing found", "ሌላ ቃል ይሞክሩ": "Try another word",
+  // auth
+  "አካውንት ይክፈቱ": "Create your account", "እንኳን ደህና መጡ": "Welcome back", "በነጻ ይመዝገቡ — ከአንድ ደቂቃ ያነሰ ጊዜ ይወስዳል": "Sign up free — it takes less than a minute",
+  "ወደ Book Store አካውንትዎ ይግቡ": "Sign in to your Book Store account", "📱 ስልክ ቁጥር": "📱 Phone", "ሙሉ ስም": "Full name", "ስም ወይም የብራንድ ስም": "Your name or brand name",
+  "የይለፍ ቃል": "Password", "ቢያንስ 6 ፊደል": "At least 6 characters", "አካውንት ክፈት": "Create account", "አካውንት አለዎት?": "Have an account?", "አዲስ ነዎት?": "New here?",
+  "የይለፍ ቃል ረሳሁ": "Forgot password", "በአንዱ ይግቡ (የይለፍ ቃል 123456": "Sign in as one (password 123456", "ሻጭ (POP TRADE": "Seller (POP TRADE",
+  "ፕሮፋይልዎን ለማየት ይግቡ": "Sign in to see your profile", "አካውንት በነጻ ይክፈቱ — መጽሐፍ ይግዙ፣ ደራሲዎችን ይከተሉ፣ የራስዎን መጽሐፍ ይሽጡ።": "Open a free account — buy books, follow authors, sell your own.",
+  "✓ ገብተዋል": "✓ Signed in", "✓ እንኳን ደህና መጡ!": "✓ Welcome!", "ትክክለኛ ስልክ ቁጥር ያስገቡ (09…": "Enter a valid phone number (09…",
+  "መጀመሪያ email ወይም ስልክ ያስገቡ": "Enter your email or phone first", "✓ የይለፍ ቃል መቀየሪያ ወደ email ተልኳል": "✓ Password reset sent to your email",
+  "በስልክ የተመዘገቡ ከሆነ በTelegram @": "If you signed up by phone, message us on Telegram @", "ያነጋግሩን": "", "በስልክ የተመዘገቡ ከሆነ Book Storeን ያነጋግሩ": "If you signed up by phone, contact Book Store",
+  // buy
+  "መጽሐፉን ይግዙ": "Buy this book", "ከታች ባለው የBook Store ሂሳብ": "Send", "ይላኩ": "to a Book Store account below",
+  "የግብይት ቁጥሩን (Transaction ID)": "Enter the Transaction ID", "ወይም": "or", "የደረሰኝ ፎቶ ያስገቡ — አንዱ በቂ ነው": "a receipt screenshot — one is enough",
+  "ክፍያው ሲረጋገጥ መጽሐፉ «የኔ መጽሐፍት» ውስጥ ይከፈታል": "Once confirmed, the book unlocks in “My books”",
+  "የክፍያ ሂሳብ ገና አልተሞላም — ቆይተው ይሞክሩ": "Payment accounts aren't set yet — try later", "(አማራጭ)": "(optional)",
+  "ለምሳሌ: TB8K2L9QX1 ወይም FT…": "e.g. TB8K2L9QX1 or FT…", "የደረሰኝ ፎቶ (Screenshot": "Receipt screenshot (Screenshot",
+  "ቢያንስ አንዱን ያስገቡ፤ ሁለቱንም ማስገባት ፈጣን ማረጋገጫ ያስገኛል።": "Provide at least one; both speed up verification.",
+  "ክፍያዬን ላክ": "Submit payment", "Transaction ID ወይም የደረሰኝ ፎቶ ያስገቡ": "Enter a Transaction ID or a receipt photo",
+  "✓ ተልኳል! ክፍያዎ እየተረጋገጠ ነው": "✓ Sent! Your payment is being verified", "✓ ኮፒ ተደርጓል": "✓ Copied",
+  // profile edit / pdf / notes
+  "ፕሮፋይል ያስተካክሉ": "Edit profile", "የፕሮፋይል ፎቶ": "Profile photo", "ስም": "Name", "ስለ እርስዎ (Bio": "About you (Bio", "✓ ተቀምጧል": "✓ Saved",
+  "— ዝግጁ ነው": "— ready", "ክፈትና አንብብ": "Open & read", "ወደ ስልክዎ አውርድ": "Download to your phone", "እየተከፈተ ነው…": "Opening…", "PDFውን መክፈት አልተቻለም —": "Couldn't open the PDF —",
+  "ማሳወቂያዎች": "Notifications", "ከBook Store ቡድን": "From the Book Store team", "ገና ማሳወቂያ የለም": "No notifications yet",
+  "የሚከተላቸው": "Following", "ሰዎች": "people", "ገና ማንም የለም": "No one yet",
+  // errors (core)
+  "ገጹን መጫን አልተቻለም": "Couldn't load the page", "ከሰርቨሩ ጋር መገናኘት አልተቻለም": "Couldn't reach the server", "ኢንተርኔትዎን ይፈትሹና ገጹን ያድሱ": "Check your internet and reload",
+  "email ወይም ስልክ ቁጥሩ ትክክል አይደለም": "Invalid email or phone number", "ይህ ስልክ/email ቀድሞ ተመዝግቧል — «ግባ» ይጠቀሙ": "This phone/email is already registered — use Sign in",
+  "የይለፍ ቃል ቢያንስ 6 ፊደል ይሁን": "Password must be at least 6 characters", "ስልክ/email ወይም የይለፍ ቃል ተሳስቷል": "Wrong phone/email or password",
+  "የይለፍ ቃል ተሳስቷል": "Wrong password", "አካውንቱ አልተገኘም": "Account not found", "የይለፍ ቃል ያስገቡ": "Enter your password",
+  "ብዙ ሙከራ ተደርጓል — ትንሽ ቆይተው ይሞክሩ": "Too many attempts — try again later", "ኢንተርኔት ይፈትሹ": "Check your internet",
+  "ፈቃድ የለዎትም — Database Rules ይፈትሹ": "Permission denied", "ስህተት ተፈጥሯል": "Something went wrong",
+  "ፎቶ ይምረጡ": "Choose a photo", "ፎቶ ብቻ ያስገቡ": "Images only", "ፎቶውን መክፈት አልተቻለም": "Couldn't open the image", "PDF ፋይል ይምረጡ": "Choose a PDF file",
+  "PDF ፋይል ብቻ ነው የሚቀበለው": "Only PDF files are accepted", "ፋይሉ": "The file is", "ነው — ከ": "— max", "MB በላይ አይቀበልም": "MB allowed",
+  "ትክክለኛ PDF ፋይል አይደለም": "Not a valid PDF file", "ፋይሉን ማንበብ አልተቻለም": "Couldn't read the file", "PDFው አልተገኘም": "PDF not found",
+  "ቀን በፊት": "days ago", "ሰዓት በፊት": "hours ago", "ደቂቃ በፊት": "min ago", "ብር": "ETB"
+};
+const EN_KEYS = Object.keys(EN).sort((a, b) => b.length - a.length);
+const SKIP = ".nt,script,style,textarea,code";
+const ETH = /[ሀ-፿]/;
+function trStr(s) {
+  if (LANG !== "en" || !s || !ETH.test(s)) return s;
+  const tr = s.trim();
+  if (EN[tr] !== undefined) return s.replace(tr, EN[tr]);
+  for (const k of EN_KEYS) { if (k.length <= 4) continue; if (s.includes(k)) { s = s.split(k).join(EN[k]); if (!ETH.test(s)) break; } }
+  if (ETH.test(s)) s = s.replace(/(^|[\s(·])([ሀ-፿]{1,6})(?=$|[\s·:)።,])/g, (m, p, w) => EN[w] !== undefined ? p + EN[w] : m);
+  return s;
+}
+const T = trStr;
+function trTree(root) {
+  if (LANG !== "en") return;
+  if (root.nodeType === 3) { if (!(root.parentElement && root.parentElement.closest(SKIP))) root.nodeValue = trStr(root.nodeValue); return; }
+  if (root.nodeType !== 1 || root.closest(SKIP)) return;
+  const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentElement && n.parentElement.closest(SKIP) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+  let n; while ((n = w.nextNode())) { const v = trStr(n.nodeValue); if (v !== n.nodeValue) n.nodeValue = v; }
+  root.querySelectorAll("[placeholder],[aria-label],[title]").forEach(e => { if (e.closest(SKIP)) return; ["placeholder", "aria-label", "title"].forEach(a => { const v = e.getAttribute(a); if (v && ETH.test(v)) e.setAttribute(a, trStr(v)); }); });
+}
+if (LANG === "en") {
+  new MutationObserver(ms => { for (const m of ms) { if (m.type === "characterData") { const v = trStr(m.target.nodeValue); if (v !== m.target.nodeValue) m.target.nodeValue = v; } else m.addedNodes.forEach(trTree); } })
+    .observe(document.body, { childList: true, subtree: true, characterData: true });
+  trTree(document.body);
+  document.title = "Book Store — Ethiopia's digital book marketplace";
+}
+
+const COVERS = {};
+/* ================== ICONS ================== */
+const P = {
+  book: '<path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6.5A2.5 2.5 0 0 0 4 21.5"/><path d="M8 7h7"/>',
+  search: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
+  home: '<path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/>',
+  plus: '<path d="M12 5v14M5 12h14"/>',
+  lib: '<path d="M4 4h4v16H4zM10 4h4v16h-4z"/><path d="m16 5 3.8-1 2.2 15.5-3.8 1z"/>',
+  user: '<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>',
+  bell: '<path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/>',
+  shield: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>',
+  lock: '<rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>',
+  wallet: '<path d="M20 7H5a2 2 0 0 1 0-4h13v4"/><path d="M3 5v14a2 2 0 0 0 2 2h15V7"/><circle cx="16" cy="14" r="1.3"/>',
+  back: '<path d="M15 18l-6-6 6-6"/>',
+  file: '<path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/>',
+  dl: '<path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/>',
+  copy: '<rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/>',
+  x: '<path d="M18 6 6 18M6 6l12 12"/>',
+  clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  upload: '<path d="M12 21V9m0 0-4 4m4-4 4 4"/><path d="M4 7V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2"/>',
+  star: '<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>',
+  users: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c1-3.5 3.5-5 6.5-5s5.5 1.5 6.5 5"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 15c2 .6 3.2 2.2 3.5 5"/>',
+  camera: '<path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.5"/>',
+  moon: '<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>',
+  sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+  tg: '<path d="m21 4-18 7.5 6 2 2 6 3.5-4 5 3.5z"/><path d="m9 13.5 7-5"/>',
+  gear: '<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>'
+};
+const I = (n, s) => `<svg class="i" viewBox="0 0 24 24"${s ? ` style="width:${s}px;height:${s}px"` : ""}>${P[n]}</svg>`;
+const VB = `<svg class="vb" viewBox="0 0 24 24" aria-label="የተረጋገጠ"><path fill="#1D9BF0" d="M12 1.5l2.5 2 3.2-.3.9 3.1 2.9 1.5-1.2 3 1.2 3-2.9 1.5-.9 3.1-3.2-.3-2.5 2-2.5-2-3.2.3-.9-3.1-2.9-1.5 1.2-3-1.2-3 2.9-1.5.9-3.1 3.2.3z"/><path d="M8 12.4l2.7 2.6L16.2 9.4" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const vb = u => u && u.verified ? VB : "";
+const av = (u, cls = "") => { u = u || {}; const c = PAL[hash(u.uid || u.name) % PAL.length]; return `<span class="av ${cls}" style="--c:${c}">${u.avatar ? `<img src="${u.avatar}" alt="">` : esc((u.name || "?").trim().charAt(0).toUpperCase())}</span>`; };
+const cover = b => b.cover ? `<img src="${b.cover}" alt="${esc(b.title)}" loading="lazy">` : `<div class="gen" style="--c:${PAL[hash(b.title) % PAL.length]}"><span class="gt"><bdi class="nt">${esc(b.title)}</bdi></span><span class="ga"><bdi class="nt">${esc(b.author || "")}</bdi></span></div>`;
+const EMPTY = (t, s = "", ic = "book") => `<div class="empty"><div class="ei">${I(ic, 26)}</div><b>${t}</b>${s}</div>`;
+
+/* ================== STATE ================== */
+let api, ME = null, ADM = false, SET = { ...DEFAULTS }, NOTES = [], feed = "all", cat = "", searchQ = "";
+const UC = {};
+async function U(uid) { if (!uid) return null; if (!UC[uid]) UC[uid] = api.user(uid); return UC[uid]; }
+const view = $("#view");
+let MYF = new Set(), MYP = {};
+function cardActs(b) {
+  const own = ME && ME.uid === b.seller, p = MYP[b.id], free = !(Number(b.price) > 0);
+  const fol = own ? "" : `<button class="cb ${MYF.has(b.seller) ? "on" : ""}" data-act="follow" data-uid="${b.seller}">${MYF.has(b.seller) ? "✓ እየተከተሉ" : "+ ተከተል"}</button>`;
+  const buy = own ? `<a class="cb pri" href="#/b/${b.id}">የራስዎ</a>` : free || (p && p.status === "approved") ? `<button class="cb pri" data-act="read" data-id="${b.id}">አንብብ</button>`
+    : p && p.status === "pending" ? `<a class="cb wait" href="#/b/${b.id}">በመጠበቅ</a>` : `<button class="cb pri" data-act="buy" data-id="${b.id}">ግዛ</button>`;
+  return `<div class="bact">${fol}${buy}</div>`;
+}
+const bookCard = (b, s) => `<div class="book"><a href="#/b/${b.id}" class="bl"><div class="cov">${cover(b)}${!(Number(b.price) > 0) ? `<span class="tag free">ነጻ</span>` : b.featured ? `<span class="tag ft">ተመራጭ</span>` : ""}</div>
+  <div class="bt nt">${esc(b.title)}</div></a><a class="ba" href="#/u/${b.seller}"><bdi class="nt">${esc(s ? s.name : (b.author || ""))}</bdi> ${vb(s)}</a>
+  <div class="bp">${birr(b.price)}${b.sales ? `<small>${b.sales} ተሽጧል</small>` : ""}</div>${cardActs(b)}</div>`;
+async function grid(books, cls = "grid") {
+  if (!books.length) return EMPTY("እስካሁን መጽሐፍ የለም", "<p>በቅርቡ አዳዲስ መጽሐፍት ይጨመራሉ</p>");
+  const us = await Promise.all(books.map(b => U(b.seller)));
+  return `<div class="${cls}">${books.map((b, i) => bookCard(b, us[i])).join("")}</div>`;
+}
+const fbtn = (uid, on) => ME && ME.uid === uid ? "" : `<button class="fbtn ${on ? "on" : ""}" data-act="follow" data-uid="${uid}">${on ? "እየተከተሉ ነው" : "ተከተል"}</button>`;
+function sheet(html) { $("#sheetBody").innerHTML = html; $("#sheet").hidden = false; }
+function closeSheet() { $("#sheet").hidden = true; $("#sheetBody").innerHTML = ""; }
+const needLogin = () => { if (ME) return false; authSheet("in"); return true; };
+
+function renderTop() {
+  const seen = Number(localStorage.getItem("bs_seen") || 0), fresh = NOTES.some(n => n.createdAt > seen);
+  $("#topRt").innerHTML = `${DEMO ? `<span class="demo hide-s">ዲሞ</span>` : ""}
+    <button class="ib tg" data-act="lang" aria-label="Language">${LANG === "en" ? "አማ" : "EN"}</button>
+    <button class="ib" data-act="theme" aria-label="Theme">${I(document.documentElement.dataset.theme === "dark" ? "sun" : "moon")}</button>
+    <button class="ib" data-act="notes" aria-label="ማሳወቂያ">${I("bell")}${fresh ? `<i class="dot"></i>` : ""}</button>
+    ${ME ? `<a href="#/u/${ME.uid}" aria-label="ፕሮፋይል">${av(ME, "sm")}</a>` : `<button class="btn dark sm" data-act="login">ግባ</button>`}`;
+  const n = NOTES[0], hid = localStorage.getItem("bs_hide");
+  $("#nstrip").innerHTML = n && hid !== String(n.createdAt) ? `<div class="nstrip"><div class="wrap">${I("bell", 16)}<span class="nt"><b>${esc(n.title)}</b> ${esc(n.body || "").slice(0, 120)}</span><button class="x" data-act="hidenote" data-t="${n.createdAt}" aria-label="ዝጋ">×</button></div></div>` : "";
+}
+function setNav(t) { $$("[data-nav]").forEach(a => a.classList.toggle("on", a.dataset.nav === t)); }
+
+async function route() {
+  const h = location.hash.replace(/^#\/?/, "").split("/"), r = h[0] || "", p = decodeURIComponent(h[1] || "");
+  if (r === "me") { if (!ME) { setNav("me"); return wall("ፕሮፋይልዎን ለማየት ይግቡ"); } location.replace("#/u/" + ME.uid); return; }
+  setNav(r === "u" && ME && p === ME.uid ? "me" : r);
+  view.innerHTML = `<div class="wrap page"><div class="skel" style="height:260px"></div></div>`;
+  window.scrollTo(0, 0);
+  if (ME) { try { const [f, ps] = await Promise.all([api.myFollowing(), api.myPurchases()]); MYF = new Set(f); MYP = Object.fromEntries(ps.map(p => [p.book, p])); } catch (e) {} } else { MYF = new Set(); MYP = {}; }
+  try {
+    if (r === "b") await bookPage(p); else if (r === "u") await profilePage(p); else if (r === "sell") await sellPage();
+    else if (r === "lib") await libPage(); else if (r === "wallet") await walletPage(); else if (r === "search") await searchPage(p); else await home();
+  } catch (e) { console.error(e); view.innerHTML = `<div class="wrap page">${EMPTY("ገጹን መጫን አልተቻለም", `<p>${esc(errMsg(e))}</p>`, "x")}</div>`; }
+}
+function wall(t) {
+  view.innerHTML = `<div class="wrap page"><div class="card" style="max-width:520px;margin:20px auto;text-align:center;padding:40px 24px">
+    <div class="empty" style="padding:0 0 10px"><div class="ei">${I("user", 26)}</div></div>
+    <h2 style="font-family:var(--fs);font-size:24px">${t}</h2>
+    <p class="muted" style="margin:8px 0 22px">አካውንት በነጻ ይክፈቱ — መጽሐፍ ይግዙ፣ ደራሲዎችን ይከተሉ፣ የራስዎን መጽሐፍ ይሽጡ።</p>
+    <div style="display:flex;gap:10px;justify-content:center"><button class="btn out" data-act="login">ግባ</button><button class="btn" data-act="signup">አካውንት ክፈት</button></div></div></div>`;
+}
+
+/* ================== HOME ================== */
+async function home() {
+  const [books, sellers, mine] = await Promise.all([api.books(), api.sellers(), ME ? api.myFollowing() : []]);
+  const fset = new Set(mine), sales = books.reduce((s, b) => s + (b.sales || 0), 0);
+  let list = feed === "following" ? books.filter(b => fset.has(b.seller)) : books;
+  if (cat) list = list.filter(b => b.category === cat);
+  const art = [...books.filter(b => b.featured && b.cover), ...books.filter(b => b.cover)].filter((b, i, a) => a.indexOf(b) === i).slice(0, 3);
+  const feat = books.filter(b => b.featured);
+  const best = [...books].sort((a, b) => (b.sales || 0) - (a.sales || 0)).slice(0, 10);
+  const cnt = {}; books.forEach(b => cnt[b.seller] = (cnt[b.seller] || 0) + 1);
+  const ss = sellers.sort((a, b) => (cnt[b.uid] || 0) - (cnt[a.uid] || 0)).slice(0, 6);
+  view.innerHTML = `
+  <section class="hero"><div class="wrap hero-in"><div>
+    ${hero()}
+    <form class="hsearch" id="hs">${I("search")}<input name="q" placeholder="መጽሐፍ፣ ደራሲ ወይም ርዕስ ይፈልጉ…"><button class="btn">ፈልግ</button></form>
+    <div class="hstats"><div><b>${num(books.length)}</b><span>መጽሐፍት</span></div><div><b>${num(sellers.length)}</b><span>ደራሲዎች</span></div><div><b>${num(sales)}</b><span>ሽያጮች</span></div></div>
+  </div>
+  <div class="hero-art">${art.map(b => `<a class="c" href="#/b/${b.id}">${cover(b)}</a>`).join("")}
+    <div class="badge">${av({ name: "B", uid: "x" }, "sm").replace(">B<", ">" + I("shield", 16) + "<")}<div><b>ማንነታቸው የተረጋገጠ ሻጮች</b><span>እያንዳንዱ ሻጭ ማንነቱ ተረጋግጦ ነው የሚሸጠው</span></div></div></div>
+  </div></section>
+  <div class="wrap">
+    <div class="trust">
+      <div><span class="ic">${I("shield")}</span><div><b>የተረጋገጡ ደራሲዎች</b><span>እያንዳንዱ ሻጭ ከመሸጡ በፊት በመታወቂያ ይረጋገጣል</span></div></div>
+      <div><span class="ic">${I("wallet")}</span><div><b>በቴሌብርና በባንክ ይክፈሉ</b><span>ክፍያዎ ሲረጋገጥ መጽሐፉ ወዲያው ይከፈታል</span></div></div>
+      <div><span class="ic">${I("lock")}</span><div><b>ደህንነቱ የተጠበቀ PDF</b><span>የገዙት መጽሐፍ ሁልጊዜ «የኔ መጽሐፍት» ውስጥ ይቀመጣል</span></div></div>
+    </div>
+    ${feat.length ? `<section class="sec"><div class="sh"><div><h2>ተመራጭ መጽሐፍት</h2><p>በBook Store ቡድን የተመረጡ</p></div></div>${await grid(feat, "shelf")}</section>` : ""}
+    ${best.length > 3 ? `<section class="sec"><div class="sh"><div><h2>በብዛት የተሸጡ</h2><p>አንባቢዎች የመረጧቸው</p></div></div>${await grid(best, "shelf")}</section>` : ""}
+    <section class="sec" id="all"><div class="sh"><div><h2>${feed === "following" ? "ከሚከተሏቸው ደራሲዎች" : cat ? esc(cat) : "ሁሉም መጽሐፍት"}</h2><p>${list.length} መጽሐፍት</p></div></div>
+      <div class="tabsbar"><button data-act="feed" data-v="all" class="${feed === "all" ? "on" : ""}">ለእርስዎ</button><button data-act="feed" data-v="following" class="${feed === "following" ? "on" : ""}">የምከተላቸው</button></div>
+      <div class="chips"><button class="chip ${cat ? "" : "on"}" data-act="cat" data-v="">ሁሉም</button>${CATS.map(c => `<button class="chip ${cat === c ? "on" : ""}" data-act="cat" data-v="${c}">${c}</button>`).join("")}</div>
+      ${feed === "following" && !ME ? EMPTY("የሚከተሏቸውን ለማየት ይግቡ", `<p style="margin-top:14px"><button class="btn sm" data-act="login">ግባ</button></p>`, "users")
+        : feed === "following" && !fset.size ? EMPTY("እስካሁን ማንንም አልተከተሉም", "<p>ከላይ ካሉት ደራሲዎች ይከተሉ</p>", "users") : await grid(list)}
+    </section>
+    ${matchMedia("(display-mode: standalone)").matches ? "" : `<section class="appband"><div class="ai">${MARK}</div><div class="at"><b>Book Store App</b><span>በስልክዎ ላይ ይጫኑት — ፈጣን፣ ከሙሉ ስክሪን ጋር፣ ያለ አሳሽ።</span></div>
+      <div class="ab"><button class="btn" data-act="install">${I("dl", 18)} App ጫን</button>${SET.apkUrl ? `<a class="btn out" href="${esc(SET.apkUrl)}" download>APK አውርድ</a>` : ""}</div></section>`}
+    <section class="cta"><div><h2>መጽሐፍ ጽፈዋል?<br>ዛሬውኑ ይሽጡት።</h2><p>አካውንት ይክፈቱ፣ ማንነትዎን ያረጋግጡ፣ PDFዎን ይጫኑ። ክፍያውን እኛ እንቀበላለን፤ ድርሻዎን ወደ ሂሳብዎ እንልካለን።</p><a class="btn gold lg" href="#/sell">መሸጥ ጀምር</a></div>
+      <div class="steps3"><div><span class="n">1</span><b>ይመዝገቡ</b><span>በስልክ ቁጥር ወይም በemail በነጻ</span></div><div><span class="n">2</span><b>ይረጋገጡ</b><span>መታወቂያና ናሙና መጽሐፍ ይላኩ</span></div><div><span class="n">3</span><b>ይሽጡ</b><span>እስከ ${MAXMB} MB PDF ይጫኑ፤ ከሽያጩ ${100 - SET.commission}% የእርስዎ ነው</span></div></div></section>
+  </div>`;
+  $("#hs").onsubmit = e => { e.preventDefault(); location.hash = "#/search/" + encodeURIComponent(e.target.q.value.trim()); };
+}
+
+function hero() {
+  const h = (SET.hero && SET.hero[LANG]) || {}, d = (SET.hero && SET.hero.am) || {};
+  const pick = k => h[k] ? `<span class="nt">${esc(h[k])}</span>` : (LANG === "en" ? "" : d[k] ? `<span class="nt">${esc(d[k])}</span>` : "");
+  return `<span class="kicker"><i></i>${pick("kicker") || "ለኢትዮጵያ ደራሲያንና አንባቢያን"}</span>
+    <h1>${pick("l1") || "ዕውቀትን ያንብቡ።"}<br><span>${pick("l2") || "ዕውቀትዎን ይሽጡ።"}</span></h1>
+    <p class="lead">${pick("lead") || "Book Store ደራሲዎች PDF መጽሐፋቸውን በቀጥታ ለአንባቢ የሚሸጡበት፣ አንባቢዎችም የሚወዷቸውን ደራሲዎች የሚከተሉበት የዲጂታል መጽሐፍ ገበያ ነው።"}</p>`;
+}
+
+/* ================== BOOK ================== */
+async function bookPage(id) {
+  const b = await api.book(id);
+  if (!b || (b.status !== "live" && !(ME && ME.uid === b.seller) && !ADM)) { view.innerHTML = `<div class="wrap page">${EMPTY("መጽሐፉ አልተገኘም", "", "book")}</div>`; return; }
+  const [s, p, on, more] = await Promise.all([U(b.seller), ME ? api.purchase(id) : null, ME ? api.following(b.seller) : false, api.booksBy(b.seller)]);
+  const own = ME && ME.uid === b.seller, free = !(Number(b.price) > 0);
+  let act;
+  if (own || ADM) act = `<div class="state ok">${own ? "ይህ የራስዎ መጽሐፍ ነው" : "Owner — ሙሉ መዳረሻ"}</div><button class="btn block lg" data-act="read" data-id="${b.id}">${I("file")} PDFውን ክፈት</button>`;
+  else if (free) act = `<button class="btn block lg" data-act="read" data-id="${b.id}">${I("dl")} በነጻ ያንብቡ</button>`;
+  else if (p && p.status === "approved") act = `<div class="state ok">✓ ይህን መጽሐፍ ገዝተዋል</div><button class="btn block lg" data-act="read" data-id="${b.id}">${I("file")} አንብብ / አውርድ</button>`;
+  else if (p && p.status === "pending") act = `<div class="state wait">${I("clock", 16)} ክፍያዎ እየተረጋገጠ ነው። ሲረጋገጥ መጽሐፉ «የኔ መጽሐፍት» ውስጥ ይከፈታል።<br>${p.txn ? `<small>Transaction: ${esc(p.txn)}</small>` : ""}</div>`;
+  else if (p && p.status === "rejected") act = `<div class="state bad">ክፍያው አልተረጋገጠም። ትክክለኛውን መረጃ እንደገና ይላኩ።</div><button class="btn gold block lg" data-act="buy" data-id="${b.id}">እንደገና ይላኩ</button>`;
+  else act = `<button class="btn block lg" data-act="buy" data-id="${b.id}">አሁን ይግዙ</button>`;
+  const others = more.filter(x => x.id !== b.id && x.status === "live").slice(0, 10);
+  view.innerHTML = `<div class="wrap page">
+    <a class="crumb" href="javascript:history.back()">${I("back", 16)} ተመለስ</a>
+    <div class="bd"><div class="cv"><div class="cov">${cover(b)}</div></div>
+    <div class="head"><span class="pill green">${esc(b.category || "ሌሎች")}</span>
+      <h1 class="nt">${esc(b.title)}</h1>
+      <div class="by">ደራሲ: <b class="nt" style="color:var(--ink)"><bdi class="nt">${esc(b.author || (s && s.name) || "")}</bdi></b></div>
+      ${b.status !== "live" ? `<div class="state bad" style="margin-top:14px">ይህ መጽሐፍ ታግዷል</div>` : ""}
+      <div class="facts"><div><span>ቅርጸት</span><b>PDF · ${mb(b.size || 0)}</b></div><div><span>ሽያጭ</span><b>${num(b.sales)}</b></div><div><span>የወጣው</span><b>${ago(b.createdAt)}</b></div></div>
+    </div>
+    <div class="about"><h3 style="font-size:17px;margin-bottom:8px">ስለ መጽሐፉ</h3><p class="desc">${b.desc ? `<bdi class="nt">${esc(b.desc)}</bdi>` : "መግለጫ አልተጻፈም።"}</p></div>
+    <aside class="buy card"><div class="muted" style="font-size:13px;font-weight:600">ዋጋ</div><div class="price">${birr(b.price)}</div><div style="height:14px"></div>${act}
+      <div class="sline"><a href="#/u/${b.seller}">${av(s)}</a><a class="mid" href="#/u/${b.seller}"><b><span class="nt">${esc(s ? s.name : "")}</span> ${vb(s)}</b><span>@${esc(s ? s.handle : "")}</span></a>${fbtn(b.seller, on)}</div>
+      <div class="note">${I("shield", 18)}<span>ክፍያዎ በBook Store በኩል ይያዛል፤ መጽሐፉ ካልደረሰዎት ገንዘብዎ ይመለሳል።</span></div></aside>
+    </div>
+    ${others.length ? `<section class="sec" style="margin-top:28px"><div class="sh"><div><h2>ተጨማሪ ከ<bdi class="nt">${esc(s ? s.name : "")}</bdi></h2></div><a href="#/u/${b.seller}">ሁሉንም ይመልከቱ →</a></div>${await grid(others, "shelf")}</section>` : ""}
+  </div>`;
+}
+
+/* ================== PROFILE ================== */
+async function profilePage(uid) {
+  const u = await api.user(uid);
+  if (!u) { view.innerHTML = `<div class="wrap page">${EMPTY("ተጠቃሚው አልተገኘም", "", "user")}</div>`; return; }
+  const self = ME && ME.uid === uid;
+  const [c, books, on, ban] = await Promise.all([api.counts(uid), api.booksBy(uid), ME && !self ? api.following(uid) : false, api.banner(uid).catch(() => null)]);
+  const live = books.filter(b => b.status === "live" || self), sales = books.reduce((s, b) => s + (b.sales || 0), 0);
+  view.innerHTML = `<div class="pcover ${ban ? "img" : ""}"${ban ? ` style="background-image:url('${ban}')"` : ""}>${self ? `<div class="wrap"><button class="cbtn" data-act="banner">${I("camera", 16)} ${ban ? "ሽፋኑን ቀይር" : "የሽፋን ፎቶ አስገባ"}</button></div>` : ""}</div><div class="wrap">
+    <div class="phead">${av(u)}<div class="pinfo"><h1><span class="nt">${esc(u.name)}</span> ${vb(u)}</h1><div class="muted">@${esc(u.handle)}${u.banned ? ` · <span class="st blocked">ታግዷል</span>` : ""}</div></div>
+      <div class="acts">${self ? `${u.seller ? `<a class="btn gold sm" href="#/wallet">${I("wallet", 16)} ገቢዬ</a>` : ""}<button class="btn out sm" data-act="edit">${I("gear", 16)} አስተካክል</button>${ADM ? `<a class="btn dark sm" href="owner.html">Owner Panel</a>` : ""}<button class="btn ghost sm" data-act="logout">ውጣ</button>` : ME ? fbtn(uid, on) : `<button class="fbtn" data-act="login">ተከተል</button>`}</div></div>
+    <div class="pstats"><button data-act="flist" data-uid="${uid}" data-dir="followers"><b id="fcount">${num(c.followers)}</b><span>ተከታዮች</span></button>
+      <button data-act="flist" data-uid="${uid}" data-dir="following"><b>${num(c.following)}</b><span>ይከተላል</span></button>
+      <div><b>${live.length}</b><span>መጽሐፍት</span></div><div><b>${num(sales)}</b><span>ሽያጮች</span></div></div>
+    ${u.bio ? `<p class="bio"><bdi class="nt">${esc(u.bio)}</bdi></p>` : ""}
+    ${self && SET.tgBot ? `<div id="tgCard" style="margin-top:16px;max-width:640px"></div>` : ""}
+    ${self && !u.seller ? `<a class="info gold" href="#/sell" style="margin-top:16px;max-width:640px">${I("shield")}<span><b>መጽሐፍ መሸጥ ይፈልጋሉ?</b> አካውንትዎን ያረጋግጡ →</span></a>` : ""}
+    <section class="sec"><div class="tabsbar"><button class="on">መጽሐፍት · ${live.length}</button></div>${await grid(live)}</section></div>`;
+  if (self && SET.tgBot) tgCard();
+}
+
+async function tgCard() {
+  const box = $("#tgCard"); if (!box) return;
+  const c = await api.myTg().catch(() => null);
+  box.innerHTML = c && c.chat ? `<div class="info" style="align-items:center">${I("tg")}<span style="flex:1"><b>Telegram ማሳወቂያ ተገናኝቷል</b>${c.user ? " · @" + esc(c.user) : ""}<br><small>ክፍያ፣ ሽያጭና አዳዲስ መጽሐፍት ወደ Telegram ይላካሉ</small></span><button class="btn out sm" data-act="tgoff">አቋርጥ</button></div>`
+    : `<div class="card" style="display:flex;align-items:center;gap:14px;padding:16px">${I("tg", 26)}<div style="flex:1"><b>Telegram ማሳወቂያ</b><div class="muted" style="font-size:13.5px">ክፍያዎ ሲረጋገጥ፣ መጽሐፍ ሲሸጡ ወይም የሚከተሉት ደራሲ አዲስ መጽሐፍ ሲያወጣ በTelegram ይነገርዎታል</div></div><button class="btn sm" data-act="tgon">አገናኝ</button></div>`;
+}
+
+/* ================== SELL ================== */
+async function sellPage() {
+  if (!ME) return wall("መጽሐፍ ለመሸጥ ይግቡ");
+  if (ME.banned) { view.innerHTML = `<div class="wrap page">${EMPTY("አካውንትዎ ታግዷል", "<p>ለበለጠ መረጃ Book Storeን ያነጋግሩ</p>", "lock")}</div>`; return; }
+  if (!ME.seller) {
+    const v = await api.myVer();
+    if (v && v.status === "pending") {
+      view.innerHTML = `<div class="wrap page"><div class="card" style="max-width:560px;margin:10px auto;text-align:center;padding:40px 24px"><div class="empty" style="padding:0 0 6px"><div class="ei">${I("clock", 26)}</div></div>
+        <h2 style="font-family:var(--fs);font-size:24px">ማረጋገጫዎ በግምገማ ላይ ነው</h2><p class="muted" style="margin-top:8px">ቡድናችን ማንነትዎን ሲያረጋግጥ መጽሐፍ መጫን ይችላሉ። (የላኩት: ${ago(v.createdAt)})</p></div></div>`;
+      return;
+    }
+    view.innerHTML = `<div class="wrap page"><div class="layout2"><div>
+      <h1 style="font-family:var(--fs);font-size:30px;margin-bottom:6px">ሻጭ ይሁኑ</h1><p class="muted" style="margin-bottom:20px">መጽሐፍ ከመሸጥዎ በፊት ማንነትዎን እናረጋግጣለን — ይህ ገዢዎችን ከአጭበርባሪዎች ይጠብቃል።</p>
+      ${v && v.status === "rejected" ? `<div class="state bad">ያለፈው ጥያቄዎ ውድቅ ሆኗል${v.note ? ": " + esc(v.note) : ""}። አስተካክለው እንደገና ይላኩ።</div>` : ""}
+      <form class="card form" id="verForm">
+        <label>ሙሉ ስም (በመታወቂያው ላይ እንዳለው)<input name="fullName" required value="${esc(ME.name)}"></label>
+        <div class="two"><label>ስልክ ቁጥር<input name="phone" type="tel" required placeholder="09..." value="${esc(ME.login && ME.login[0] === "+" ? ME.login : "")}"></label>
+        <label>Telegram username<input name="telegram" required placeholder="@username"></label></div>
+        <label>የመታወቂያ ፎቶ<small>የቀበሌ/ብሔራዊ መታወቂያ፣ መንጃ ፈቃድ ወይም ፓስፖርት — ስምና ፎቶ በግልጽ የሚታይ</small><input name="idPhoto" type="file" accept="image/*" required></label>
+        <div class="two"><label>የክፍያ መቀበያ<select name="payMethod">${PAYM.map(m => `<option>${m}</option>`).join("")}</select></label>
+        <label>የሂሳብ / ስልክ ቁጥር<input name="payAccount" required></label></div>
+        <label>የሂሳቡ ባለቤት ስም<input name="payName" required></label>
+        <label>ናሙና መጽሐፍ (PDF)<small>የመጽሐፍዎን ጥራት ለማየት — ከ${MAXMB} MB መብለጥ የለበትም</small><input name="sample" type="file" accept="application/pdf,.pdf" required data-pdf><div class="mbox"></div></label>
+        <label class="check"><input type="checkbox" required> የምሸጣቸው መጽሐፍት የራሴ ወይም የመሸጥ ሕጋዊ መብት ያለኝ መሆናቸውን አረጋግጣለሁ።</label>
+        <button class="btn lg block" type="submit">ለማረጋገጫ ላክ</button>
+      </form></div>
+      <aside class="card" style="position:sticky;top:84px"><h3 style="font-size:17px;margin-bottom:14px">እንዴት ይሰራል?</h3>
+        <ol class="steps"><li><span>ይህን ቅጽ ይሙሉና ይላኩ</span></li><li><span>ቡድናችን ብዙውን ጊዜ በ24 ሰዓት ውስጥ ያረጋግጣል</span></li><li><span>PDF መጽሐፍዎን (እስከ ${MAXMB} MB) ይጫኑ</span></li><li><span>ገዢዎች ለBook Store ይከፍላሉ፤ ከ${SET.commission}% ኮሚሽን በኋላ ቀሪው ወደ ሂሳብዎ ይላካል</span></li></ol>
+        <div class="info" style="margin-top:18px">${I("lock", 18)}<span>መታወቂያዎና የሂሳብ መረጃዎ ለBook Store ቡድን ብቻ ነው የሚታየው።</span></div></aside></div></div>`;
+    $("#verForm").onsubmit = async e => {
+      e.preventDefault(); const f = e.target, btn = f.querySelector("[type=submit]");
+      try {
+        btn.disabled = true; btn.textContent = "በመላክ ላይ…"; onProgress = p => btn.textContent = "በመጫን ላይ… " + p + "%";
+        const [idPhoto, b64] = await Promise.all([compress(f.idPhoto.files[0], 1100, .72), readPdf(f.sample.files[0])]);
+        await api.verify({ fullName: f.fullName.value.trim(), phone: f.phone.value.trim(), telegram: f.telegram.value.trim().replace(/^@/, ""), idPhoto, payMethod: f.payMethod.value, payAccount: f.payAccount.value.trim(), payName: f.payName.value.trim() }, b64);
+        api.outbox("kyc", {}); toast("✓ ተልኳል! በቅርቡ እናረጋግጣለን"); route();
+      } catch (x) { toast(errMsg(x), 1); btn.disabled = false; btn.textContent = "ለማረጋገጫ ላክ"; }
+    };
+    return;
+  }
+  const [books, sales, pays] = await Promise.all([api.booksBy(ME.uid), api.sales(ME.uid), api.payouts(ME.uid)]);
+  const ok = sales.filter(p => p.status === "approved"), gross = ok.reduce((s, p) => s + Number(p.price || 0), 0);
+  const share = Math.round(gross * (100 - SET.commission) / 100), paid = pays.reduce((s, p) => s + Number(p.amount || 0), 0);
+  view.innerHTML = `<div class="wrap page">
+    <div class="sh"><div><h2 style="font-size:28px">የሻጭ ዳሽቦርድ</h2><p>እንኳን ደህና መጡ፣ <span class="nt">${esc(ME.name)}</span> ${vb(ME)}</p></div><a class="btn gold" href="#/wallet">${I("wallet", 18)} ገቢዬ / ወጪ ጠይቅ</a></div>
+    <div class="kpis"><div class="kpi hl"><span>ያልተከፈለዎት</span><b>${num(Math.max(0, share - paid))} ብር</b></div><div class="kpi"><span>የተሸጡ</span><b>${num(ok.length)}</b></div>
+      <div class="kpi"><span>የእርስዎ ድርሻ (${100 - SET.commission}%)</span><b>${num(share)} ብር</b></div><div class="kpi"><span>የተከፈለዎት</span><b>${num(paid)} ብር</b></div></div>
+    <div class="layout2" style="margin-top:28px"><div>
+      <div class="sh"><div><h2>የኔ መጽሐፍት</h2><p>${books.length} መጽሐፍት</p></div></div>
+      <div class="rows">${books.length ? books.map(b => `<div class="row"><a class="cov" href="#/b/${b.id}">${cover(b)}</a><div class="mid"><b><bdi class="nt">${esc(b.title)}</bdi></b><span>${birr(b.price)} · ${num(b.sales)} ሽያጭ · ${ago(b.createdAt)}</span></div><span class="st ${b.status}">${b.status === "live" ? "በሽያጭ ላይ" : "ታግዷል"}</span><button class="btn danger sm" data-act="delbook" data-id="${b.id}">ሰርዝ</button></div>`).join("") : EMPTY("እስካሁን መጽሐፍ አልጫኑም", "<p>በቀኝ በኩል ያለውን ቅጽ ተጠቅመው የመጀመሪያ መጽሐፍዎን ይጫኑ</p>")}</div>
+      ${sales.length ? `<div class="sh" style="margin-top:28px"><div><h2>የቅርብ ሽያጮች</h2></div></div><div class="rows">${sales.slice(0, 15).map(p => `<div class="row"><div class="mid"><b><bdi class="nt">${esc(p.bookTitle)}</bdi></b><span><bdi class="nt">${esc(p.buyerName)}</bdi> · ${birr(p.price)} · ${ago(p.createdAt)}</span></div><span class="st ${p.status}">${{ pending: "በመጠበቅ ላይ", approved: "ተረጋግጧል", rejected: "ውድቅ" }[p.status]}</span></div>`).join("")}</div>` : ""}
+    </div>
+    <aside><form class="card form" id="upForm"><h3 style="font-size:18px">${I("upload", 18)} አዲስ መጽሐፍ ጫን</h3>
+      <label>የመጽሐፉ ርዕስ<input name="title" required maxlength="120"></label>
+      <label>ደራሲ<input name="author" value="${esc(ME.name)}" maxlength="80"></label>
+      <div class="two"><label>ምድብ<select name="category">${CATS.map(c => `<option>${c}</option>`).join("")}</select></label>
+      <label>ዋጋ (ብር)<input name="price" type="number" min="0" step="1" required value="150"></label></div>
+      <small style="margin-top:-8px">ዋጋውን 0 ካደረጉ መጽሐፉ ነጻ ይሆናል</small>
+      <label>ስለ መጽሐፉ<textarea name="desc" maxlength="2000" placeholder="መጽሐፉ ስለምን ነው? ለማን ይጠቅማል?"></textarea></label>
+      <label>የሽፋን ፎቶ<small>ካላስገቡ በራሱ ይዘጋጃል</small><input name="cover" type="file" accept="image/*"></label>
+      <label>የPDF ፋይል<small>ከፍተኛው ${MAXMB} MB</small><input name="pdf" type="file" accept="application/pdf,.pdf" required data-pdf><div class="mbox"></div></label>
+      <button class="btn lg block" type="submit">መጽሐፉን አትም</button></form></aside></div></div>`;
+  $("#upForm").onsubmit = async e => {
+    e.preventDefault(); const f = e.target, btn = f.querySelector("[type=submit]");
+    try {
+      btn.disabled = true; btn.textContent = "እየተዘጋጀ ነው…"; onProgress = p => btn.textContent = "እየተጫነ ነው… " + p + "%";
+      const file = f.pdf.files[0], b64 = await readPdf(file), cv = f.cover.files[0] ? await compress(f.cover.files[0], 560, .82) : "";
+      const id = await api.addBook({ title: f.title.value.trim(), author: f.author.value.trim(), category: f.category.value, price: Math.max(0, Math.round(Number(f.price.value) || 0)), desc: f.desc.value.trim(), cover: cv, size: file.size }, b64);
+      api.outbox("book", { book: id }); toast("✓ መጽሐፉ ታትሟል!"); location.hash = "#/b/" + id;
+    } catch (x) { toast(errMsg(x), 1); btn.disabled = false; btn.textContent = "መጽሐፉን አትም"; }
+  };
+}
+
+/* ================== WALLET ================== */
+async function walletPage() {
+  if (!ME) return wall("ገቢዎን ለማየት ይግቡ");
+  if (!ME.seller) { view.innerHTML = `<div class="wrap page">${EMPTY("ገቢ የሚታየው ለሻጮች ነው", `<p style="margin-top:14px"><a class="btn sm" href="#/sell">ሻጭ ይሁኑ</a></p>`, "wallet")}</div>`; return; }
+  const [books, sales, pays, wds] = await Promise.all([api.booksBy(ME.uid), api.sales(ME.uid), api.payouts(ME.uid), api.myWithdrawals().catch(() => [])]);
+  const c = SET.commission, sh = p => Math.round(Number(p.price || 0) * (100 - c) / 100);
+  const ok = sales.filter(p => p.status === "approved"), gross = ok.reduce((s, p) => s + Number(p.price || 0), 0), share = ok.reduce((s, p) => s + sh(p), 0);
+  const paid = pays.reduce((s, p) => s + Number(p.amount || 0), 0), pend = wds.filter(w => w.status === "pending").reduce((s, w) => s + Number(w.amount || 0), 0);
+  const avail = Math.max(0, share - paid - pend), min = Number(SET.minWithdraw || 0);
+  const per = {}; ok.forEach(p => { per[p.book] = per[p.book] || { n: 0, g: 0, s: 0, t: p.bookTitle }; per[p.book].n++; per[p.book].g += Number(p.price || 0); per[p.book].s += sh(p); });
+  const bm = Object.fromEntries(books.map(b => [b.id, b]));
+  const hist = [...ok.map(p => ({ t: p.createdAt, h: `<bdi class="nt">«${esc(p.bookTitle)}»</bdi> ተሸጠ`, s: `<bdi class="nt">${esc(p.buyerName || "")}</bdi>`, a: "+" + num(sh(p)), cls: "in" })), ...pays.map(p => ({ t: p.createdAt, h: "ወደ ሂሳብዎ ተልኳል", s: `<bdi class="nt">${esc(p.note || "")}</bdi>`, a: "−" + num(p.amount), cls: "out" }))].sort((a, b) => b.t - a.t).slice(0, 30);
+  const WL = { pending: "በሂደት ላይ", paid: "ተከፍሏል", rejected: "ውድቅ" };
+  view.innerHTML = `<div class="wrap page">
+    <div class="sh"><div><h2 style="font-size:28px">ገቢዬ</h2><p>የሸጡትን ገንዘብ ይመልከቱ፣ ወጪ ይጠይቁ</p></div><a class="btn out sm" href="#/sell">← የሻጭ ዳሽቦርድ</a></div>
+    <div class="wal"><div><span>ለማውጣት ዝግጁ</span><b>${num(avail)} <small>ብር</small></b><em>ከእያንዳንዱ ሽያጭ ${100 - c}% የእርስዎ ነው${min ? ` · ዝቅተኛው ወጪ ${num(min)} ብር` : ""}</em></div>
+      <button class="btn gold lg" data-act="withdraw" data-a="${avail}" ${avail <= 0 || avail < min ? "disabled" : ""}>${I("wallet", 18)} ወጪ ጠይቅ</button></div>
+    <div class="kpis" style="margin-top:14px"><div class="kpi"><span>ጠቅላላ ሽያጭ</span><b>${num(gross)} ብር</b></div><div class="kpi"><span>የእርስዎ ድርሻ</span><b>${num(share)} ብር</b></div>
+      <div class="kpi"><span>የወጣ (የተከፈለዎት)</span><b>${num(paid)} ብር</b></div><div class="kpi"><span>በሂደት ላይ ያለ ወጪ</span><b>${num(pend)} ብር</b></div></div>
+    <div class="layout2" style="margin-top:28px"><div>
+      <div class="sh"><div><h2>ገቢ በመጽሐፍ</h2></div></div>
+      <div class="rows">${Object.keys(per).length ? Object.entries(per).sort((a, b) => b[1].s - a[1].s).map(([id, x]) => `<div class="row"><a class="cov" href="#/b/${id}">${cover(bm[id] || { title: x.t })}</a><div class="mid"><b class="nt">${esc(x.t)}</b><span>${x.n} ሽያጭ · ${num(x.g)} ብር ጠቅላላ</span></div><b style="color:var(--brand)">${num(x.s)} ብር</b></div>`).join("") : EMPTY("ገና የተረጋገጠ ሽያጭ የለም", "", "wallet")}</div>
+      <div class="sh" style="margin-top:28px"><div><h2>እንቅስቃሴ</h2></div></div>
+      <div class="rows">${hist.length ? hist.map(x => `<div class="row"><div class="mid"><b>${x.h}</b><span>${x.s} · ${ago(x.t)}</span></div><b class="amt ${x.cls}">${x.a} ብር</b></div>`).join("") : EMPTY("ገና እንቅስቃሴ የለም", "", "clock")}</div>
+    </div><aside><div class="sh"><div><h2>የወጪ ጥያቄዎች</h2></div></div>
+      <div class="rows">${wds.length ? wds.map(w => `<div class="row"><div class="mid"><b>${num(w.amount)} ብር</b><span><bdi class="nt">${esc(w.method)} · ${esc(w.account)}</bdi> · ${ago(w.createdAt)}${w.note ? `<br><bdi class="nt">${esc(w.note)}</bdi>` : ""}</span></div><span class="st ${w.status === "paid" ? "approved" : w.status}">${WL[w.status]}</span></div>`).join("") : EMPTY("ገና ወጪ አልጠየቁም", "", "wallet")}</div>
+      <div class="info" style="margin-top:14px">${I("clock", 18)}<span>የወጪ ጥያቄ ብዙውን ጊዜ በ24–48 ሰዓት ውስጥ ይከፈላል። ሲከፈል በTelegram ይነገርዎታል።</span></div></aside></div></div>`;
+}
+async function withdrawSheet(avail) {
+  const v = await api.myVer().catch(() => null) || {}, min = Number(SET.minWithdraw || 0);
+  sheet(`<h3>ወጪ ይጠይቁ</h3><p class="subt">ለማውጣት ዝግጁ: <b style="color:var(--ink)">${num(avail)} ብር</b></p><form class="form" id="wdF">
+    <label>መጠን (ብር)<input name="amt" type="number" min="${Math.max(1, min)}" max="${avail}" step="1" required value="${avail}"></label>
+    <div class="two"><label>የክፍያ መቀበያ<select name="m">${PAYM.map(m => `<option ${m === v.payMethod ? "selected" : ""}>${m}</option>`).join("")}</select></label>
+    <label>የሂሳብ / ስልክ ቁጥር<input name="acc" required value="${esc(v.payAccount || "")}"></label></div>
+    <label>የሂሳቡ ባለቤት ስም<input name="nm" required value="${esc(v.payName || ME.name)}"></label>
+    <button class="btn gold lg block" type="submit">ጥያቄውን ላክ</button></form>`);
+  $("#wdF").onsubmit = async e => {
+    e.preventDefault(); const f = e.target, a = Math.round(Number(f.amt.value) || 0), btn = f.querySelector("[type=submit]");
+    if (a <= 0 || a > avail) return toast("ትክክለኛ መጠን ያስገቡ", 1); if (min && a < min) return toast(T("ዝቅተኛው ወጪ") + " " + num(min) + " " + T("ብር"), 1);
+    btn.disabled = true;
+    try { await api.requestWithdraw({ amount: a, method: f.m.value, account: f.acc.value.trim(), name: f.nm.value.trim() }); api.outbox("withdraw", { amount: a }); closeSheet(); toast("✓ የወጪ ጥያቄዎ ተልኳል"); route(); }
+    catch (x) { toast(errMsg(x), 1); btn.disabled = false; }
+  };
+}
+
+/* ================== LIBRARY ================== */
+async function libPage() {
+  if (!ME) return wall("የገዟቸውን መጽሐፍት ለማየት ይግቡ");
+  const ps = await api.myPurchases(), bs = await Promise.all(ps.map(p => api.book(p.book)));
+  const L = { pending: "በመረጋገጥ ላይ", approved: "ተከፍቷል", rejected: "ውድቅ ሆኗል" };
+  view.innerHTML = `<div class="wrap page"><div class="sh"><div><h2 style="font-size:28px">የኔ መጽሐፍት</h2><p>${ps.length} መጽሐፍት</p></div></div>
+    <div class="rows">${ps.length ? ps.map((p, i) => { const b = bs[i] || { title: p.bookTitle, id: p.book };
+      return `<div class="row"><a class="cov" href="#/b/${p.book}">${cover(b)}</a><div class="mid"><b><bdi class="nt">${esc(b.title)}</bdi></b><span>${birr(p.price)} · ${ago(p.createdAt)}</span></div><span class="st ${p.status}">${L[p.status]}</span>
+      ${p.status === "approved" && bs[i] ? `<button class="btn sm" data-act="read" data-id="${p.book}">አንብብ</button>` : p.status === "rejected" ? `<a class="btn out sm" href="#/b/${p.book}">እንደገና</a>` : ""}</div>`; }).join("")
+      : EMPTY("እስካሁን መጽሐፍ አልገዙም", `<p style="margin-top:14px"><a class="btn sm" href="#/">መጽሐፍት ይመልከቱ</a></p>`, "lib")}</div>
+    <div class="info gold" style="margin-top:18px">${I("clock", 18)}<span>ክፍያ ከላኩ በኋላ ማረጋገጫው ብዙውን ጊዜ ጥቂት ሰዓታት ይወስዳል።${SET.telegram ? ` ለጥያቄ: <a href="https://t.me/${esc(SET.telegram)}" target="_blank" style="font-weight:800">@${esc(SET.telegram)}</a>` : ""}</span></div></div>`;
+}
+
+/* ================== SEARCH ================== */
+async function searchPage(q0) {
+  if (q0) searchQ = q0;
+  const [books, users] = await Promise.all([api.books(), api.sellers()]);
+  view.innerHTML = `<div class="wrap page"><div class="hsearch" style="max-width:none;margin:0 0 24px;box-shadow:none">${I("search")}<input id="q" type="search" placeholder="መጽሐፍ፣ ደራሲ ወይም ሻጭ ይፈልጉ…" value="${esc(searchQ)}" autocomplete="off"></div>
+    <div class="chips">${CATS.map(c => `<button class="chip" data-act="qcat" data-v="${c}">${c}</button>`).join("")}</div><div id="res"></div></div>`;
+  const run = async () => {
+    const q = $("#q").value.trim().toLowerCase(); searchQ = q;
+    const bl = q ? books.filter(b => (b.title + " " + (b.author || "") + " " + (b.desc || "") + " " + (b.category || "")).toLowerCase().includes(q)) : books;
+    const ul = q ? users.filter(u => (u.name + " " + u.handle).toLowerCase().includes(q)) : [];
+    $("#res").innerHTML = (ul.length ? `<div class="sh"><div><h2>ደራሲዎች</h2></div></div><div class="sellers" style="margin-bottom:28px">${ul.map(u => `<a class="seller" href="#/u/${u.uid}">${av(u)}<div class="mid"><div class="nm"><bdi class="nt">${esc(u.name)}</bdi> ${vb(u)}</div><div class="sub">@${esc(u.handle)}</div></div></a>`).join("")}</div>` : "")
+      + `<div class="sh"><div><h2>መጽሐፍት</h2><p>${bl.length} ውጤቶች</p></div></div>` + (bl.length ? await grid(bl) : EMPTY("ምንም አልተገኘም", "<p>ሌላ ቃል ይሞክሩ</p>", "search"));
+  };
+  let t; $("#q").oninput = () => { clearTimeout(t); t = setTimeout(run, 200); };
+  await run(); if (!searchQ && matchMedia("(min-width:861px)").matches) $("#q").focus();
+}
+
+/* ================== SHEETS ================== */
+function authSheet(mode, how) {
+  how = how || localStorage.getItem("bs_how") || "phone";
+  const up = mode === "up", ph = how === "phone";
+  sheet(`<h3>${up ? "አካውንት ይክፈቱ" : "እንኳን ደህና መጡ"}</h3><p class="subt">${up ? "በነጻ ይመዝገቡ — ከአንድ ደቂቃ ያነሰ ጊዜ ይወስዳል" : "ወደ Book Store አካውንትዎ ይግቡ"}</p>
+    <div class="seg" style="margin-bottom:18px"><button data-act="how" data-m="${mode}" data-v="phone" class="${ph ? "on" : ""}">📱 ስልክ ቁጥር</button><button data-act="how" data-m="${mode}" data-v="email" class="${ph ? "" : "on"}">✉️ Email</button></div>
+    <form class="form" id="authF">
+      ${up ? `<label>ሙሉ ስም<input name="name" required maxlength="60" placeholder="ስም ወይም የብራንድ ስም" autocomplete="name"></label>` : ""}
+      ${ph ? `<label>ስልክ ቁጥር<input name="login" type="tel" required placeholder="09 11 22 33 44" autocomplete="tel"></label>` : `<label>Email<input name="login" type="email" required placeholder="you@gmail.com" autocomplete="email"></label>`}
+      <label>የይለፍ ቃል<input name="pw" type="password" required minlength="6" placeholder="ቢያንስ 6 ፊደል" autocomplete="${up ? "new-password" : "current-password"}"></label>
+      <button class="btn lg block" type="submit">${up ? "አካውንት ክፈት" : "ግባ"}</button>
+      <p style="text-align:center;font-size:14px">${up ? `አካውንት አለዎት? <a href="javascript:void 0" data-act="login" style="color:var(--brand);font-weight:800">ግባ</a>` : `አዲስ ነዎት? <a href="javascript:void 0" data-act="signup" style="color:var(--brand);font-weight:800">አካውንት ክፈት</a> · <a href="javascript:void 0" data-act="forgot" class="muted">የይለፍ ቃል ረሳሁ</a>`}</p>
+    </form>
+    ${DEMO && !up ? `<div class="info gold" style="margin-top:16px;display:block"><b>ዲሞ:</b> በአንዱ ይግቡ (የይለፍ ቃል 123456)<div style="display:flex;gap:6px;margin-top:10px;flex-wrap:wrap"><button class="btn sm out" data-act="demo" data-e="0933000000">ገዢ</button><button class="btn sm out" data-act="demo" data-e="0922000000">ሻጭ (POP TRADE)</button></div></div>` : ""}`);
+  $("#authF").onsubmit = async e => {
+    e.preventDefault(); const f = e.target, btn = f.querySelector("[type=submit]"), login = f.login.value.trim();
+    if (ph && normPhone(login).length < 12) return toast("ትክክለኛ ስልክ ቁጥር ያስገቡ (09…)", 1);
+    btn.disabled = true;
+    try { up ? await api.signUp(f.name.value.trim(), login, f.pw.value) : await api.signIn(login, f.pw.value); closeSheet(); toast(up ? "✓ እንኳን ደህና መጡ!" : "✓ ገብተዋል"); }
+    catch (x) { toast(errMsg(x), 1); btn.disabled = false; }
+  };
+}
+function buySheet(b) {
+  const pays = (SET.pay || []).filter(p => p.number);
+  sheet(`<h3>መጽሐፉን ይግዙ</h3><p class="subt"><bdi class="nt">${esc(b.title)}</bdi> · <b style="color:var(--ink)">${birr(b.price)}</b></p>
+    <ol class="steps" style="margin-bottom:18px"><li><span>ከታች ባለው የBook Store ሂሳብ <b>${birr(b.price)}</b> ይላኩ</span></li><li><span>የግብይት ቁጥሩን (Transaction ID) <b>ወይም</b> የደረሰኝ ፎቶ ያስገቡ — አንዱ በቂ ነው</span></li><li><span>ክፍያው ሲረጋገጥ መጽሐፉ «የኔ መጽሐፍት» ውስጥ ይከፈታል</span></li></ol>
+    <div style="display:grid;gap:10px;margin-bottom:20px">${pays.length ? pays.map(p => `<div class="acc"><div class="mid"><span class="muted" style="font-size:12.5px;font-weight:600"><bdi class="nt">${esc(p.name)}</bdi> · ${esc(p.owner)}</span><br><b>${esc(p.number)}</b></div><button class="btn out sm" data-act="copy" data-v="${esc(String(p.number).replace(/\s/g, ""))}">${I("copy", 15)} ኮፒ</button></div>`).join("") : `<div class="state bad">የክፍያ ሂሳብ ገና አልተሞላም — ቆይተው ይሞክሩ</div>`}</div>
+    <form class="form" id="buyF"><label>Transaction ID <small>(አማራጭ)</small><input name="txn" placeholder="ለምሳሌ: TB8K2L9QX1 ወይም FT…" maxlength="60"></label>
+      <label>የደረሰኝ ፎቶ (Screenshot) <small>(አማራጭ)</small><input name="rc" type="file" accept="image/*"></label>
+      <small style="margin-top:-6px">ቢያንስ አንዱን ያስገቡ፤ ሁለቱንም ማስገባት ፈጣን ማረጋገጫ ያስገኛል።</small>
+      <button class="btn lg block" type="submit" ${pays.length ? "" : "disabled"}>ክፍያዬን ላክ</button></form>`);
+  $("#buyF").onsubmit = async e => {
+    e.preventDefault(); const f = e.target, btn = f.querySelector("[type=submit]");
+    if (!f.txn.value.trim() && !f.rc.files[0]) return toast("Transaction ID ወይም የደረሰኝ ፎቶ ያስገቡ", 1);
+    btn.disabled = true; btn.textContent = "በመላክ ላይ…";
+    try { const rc = f.rc.files[0] ? await compress(f.rc.files[0], 1000, .7) : ""; await api.buy(b, f.txn.value.trim(), rc, ME.name); api.outbox("buy", { book: b.id }); closeSheet(); toast("✓ ተልኳል! ክፍያዎ እየተረጋገጠ ነው"); route(); }
+    catch (x) { toast(errMsg(x), 1); btn.disabled = false; btn.textContent = "ክፍያዬን ላክ"; }
+  };
+}
+function editSheet() {
+  sheet(`<h3>ፕሮፋይል ያስተካክሉ</h3><p class="subt">${esc(ME.login)}</p><form class="form" id="edF">
+    <div style="display:flex;align-items:center;gap:14px">${av(ME)}<label style="flex:1">የፕሮፋይል ፎቶ<input name="avatar" type="file" accept="image/*"></label></div>
+    <label>ስም<input name="name" required maxlength="60" value="${esc(ME.name)}"></label>
+    <label>Username<input name="handle" required maxlength="30" value="${esc(ME.handle)}"></label>
+    <label>ስለ እርስዎ (Bio)<textarea name="bio" maxlength="300">${esc(ME.bio || "")}</textarea></label>
+    <button class="btn lg block" type="submit">አስቀምጥ</button></form>`);
+  $("#edF").onsubmit = async e => {
+    e.preventDefault(); const f = e.target, btn = f.querySelector("[type=submit]"); btn.disabled = true;
+    try { const d = { name: f.name.value.trim(), handle: f.handle.value.trim().replace(/^@/, "").replace(/[^a-z0-9_.]/gi, "").toLowerCase() || ME.handle, bio: f.bio.value.trim() };
+      if (f.avatar.files[0]) d.avatar = await compress(f.avatar.files[0], 240, .82);
+      await api.saveMe(d); delete UC[ME.uid]; closeSheet(); toast("✓ ተቀምጧል"); route(); }
+    catch (x) { toast(errMsg(x), 1); btn.disabled = false; }
+  };
+}
+function pdfSheet(b64, title) {
+  const { url, size } = pdfUrl(b64), name = String(title || "book").replace(/[^\p{L}\p{N} _-]/gu, "").trim() + ".pdf";
+  sheet(`<h3><bdi class="nt">${esc(title)}</bdi></h3><p class="subt">PDF · ${mb(size)} — ዝግጁ ነው</p><div class="form">
+    <a class="btn lg block" href="${url}" target="_blank" rel="noopener">${I("file")} ክፈትና አንብብ</a>
+    <a class="btn out lg block" href="${url}" download="${esc(name)}">${I("dl")} ወደ ስልክዎ አውርድ</a></div>`);
+}
+
+/* ================== ACTIONS ================== */
+const ACT = {
+  close: closeSheet,
+  login: () => authSheet("in"), signup: () => authSheet("up"),
+  how(el) { localStorage.setItem("bs_how", el.dataset.v); authSheet(el.dataset.m, el.dataset.v); },
+  async demo(el) { try { await api.signIn(el.dataset.e, "123456"); closeSheet(); toast("✓ ገብተዋል"); } catch (x) { toast(errMsg(x), 1); } },
+  async forgot() {
+    const f = $("#authF"), l = f && f.login.value.trim();
+    if (!l) return toast("መጀመሪያ email ወይም ስልክ ያስገቡ", 1);
+    if (!isEmail(l)) return toast(SET.telegram ? "በስልክ የተመዘገቡ ከሆነ በTelegram @" + SET.telegram + " ያነጋግሩን" : "በስልክ የተመዘገቡ ከሆነ Book Storeን ያነጋግሩ", 1);
+    try { await api.reset(l); toast("✓ የይለፍ ቃል መቀየሪያ ወደ email ተልኳል"); } catch (x) { toast(errMsg(x), 1); }
+  },
+  async logout() { await api.signOut(); location.hash = "#/"; toast("ወጥተዋል"); },
+  feed(el) { feed = el.dataset.v; route().then(() => { const a = $("#all"); a && a.scrollIntoView(); }); },
+  cat(el) { cat = el.dataset.v; route().then(() => { const a = $("#all"); a && a.scrollIntoView(); }); },
+  qcat(el) { $("#q").value = el.dataset.v; $("#q").dispatchEvent(new Event("input")); },
+  edit: editSheet,
+  withdraw(el) { withdrawSheet(Number(el.dataset.a)); },
+  async install() {
+    if (window.__bip) { window.__bip.prompt(); const r = await window.__bip.userChoice.catch(() => ({})); if (r.outcome === "accepted") toast("✓ App ተጭኗል"); window.__bip = null; return; }
+    const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
+    sheet(`<h3>Book Store App ይጫኑ</h3><p class="subt">${ios ? "በiPhone/iPad ላይ፦" : "በAndroid ላይ (Chrome)፦"}</p><ol class="steps">${ios
+      ? `<li><span>ከታች ያለውን <b>Share</b> (⬆️) ይንኩ</span></li><li><span><b>Add to Home Screen</b> ይምረጡ</span></li><li><span><b>Add</b> ይጫኑ — Book Store በስልክዎ ላይ ይገኛል</span></li>`
+      : `<li><span>ከላይ በቀኝ ያለውን <b>⋮</b> ይንኩ</span></li><li><span><b>Install app</b> ወይም <b>Add to Home screen</b> ይምረጡ</span></li><li><span><b>Install</b> ይጫኑ — Book Store እንደ App ይከፈታል</span></li>`}</ol>
+      ${SET.apkUrl ? `<a class="btn out lg block" style="margin-top:18px" href="${esc(SET.apkUrl)}" download>APK አውርድ</a>` : ""}`);
+  },
+  banner() {
+    sheet(`<h3>የሽፋን ፎቶ</h3><p class="subt">ከፕሮፋይል ፎቶዎ በላይ የሚታይ ትልቅ ምስል — ልክ እንደ YouTube። ሰፊ (አግድም) ምስል ይምረጡ፤ የሚመከረው 1500 × 500።</p>
+      <div id="bprev" class="pcover" style="height:140px;border-radius:12px;margin-bottom:14px"></div>
+      <div class="form"><label>ምስል ይምረጡ<input id="bfile" type="file" accept="image/*"></label>
+      <button class="btn lg block" id="bsave" disabled>አስቀምጥ</button><button class="btn danger block" data-act="bannerdel">ሽፋኑን አስወግድ</button></div>`);
+    let img = "";
+    $("#bfile").onchange = async e => { try { img = await compress(e.target.files[0], 1600, .8); $("#bprev").style.backgroundImage = `url('${img}')`; $("#bprev").classList.add("img"); $("#bsave").disabled = false; } catch (x) { toast(errMsg(x), 1); } };
+    $("#bsave").onclick = async () => { const b = $("#bsave"); b.disabled = true; b.textContent = T("በመጫን ላይ…"); try { await api.saveBanner(img); closeSheet(); toast("✓ የሽፋን ፎቶ ተቀምጧል"); route(); } catch (x) { toast(errMsg(x), 1); b.disabled = false; } };
+  },
+  async bannerdel() { try { await api.saveBanner(null); closeSheet(); toast("ሽፋኑ ተወግዷል"); route(); } catch (x) { toast(errMsg(x), 1); } },
+  lang() { localStorage.setItem("bs_lang", LANG === "en" ? "am" : "en"); location.reload(); },
+  theme() { const d = document.documentElement.dataset.theme === "dark" ? "light" : "dark"; document.documentElement.dataset.theme = d; localStorage.setItem("bs_theme", d); renderTop(); },
+  async tgon() {
+    const code = Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
+    const w = window.open("about:blank", "_blank");
+    try { await api.tgLink(code, { name: ME.name, lang: LANG }); const url = "https://t.me/" + SET.tgBot.replace(/^@/, "") + "?start=" + code; if (w) w.location = url; else location.href = url;
+      sheet(`<h3>Telegram ላይ «Start» ይጫኑ</h3><p class="subt">Telegram ተከፍቶ «Start» ሲጫኑ አካውንትዎ ይገናኛል። ማረጋገጫ መልዕክት በጥቂት ደቂቃዎች ውስጥ ይደርስዎታል።</p><a class="btn lg block" href="${url}" target="_blank">${I("tg")} Telegram ክፈት</a>`); }
+    catch (x) { if (w) w.close(); toast(errMsg(x), 1); }
+  },
+  async tgoff() { if (!confirm(T("የTelegram ማሳወቂያ ይቋረጥ?"))) return; try { await api.unlinkTg(); tgCard(); toast("ተቋርጧል"); } catch (x) { toast(errMsg(x), 1); } },
+  notes() {
+    localStorage.setItem("bs_seen", Date.now()); renderTop();
+    sheet(`<h3>ማሳወቂያዎች</h3><p class="subt">ከBook Store ቡድን</p><div class="nlist">${NOTES.length ? NOTES.map(n => `<div class="n nt"><b><bdi class="nt">${esc(n.title)}</bdi></b><p>${esc(n.body || "")}</p><small>${ago(n.createdAt)}</small></div>`).join("") : EMPTY("ገና ማሳወቂያ የለም", "", "bell")}</div>`);
+  },
+  hidenote(el) { localStorage.setItem("bs_hide", el.dataset.t); renderTop(); },
+  async follow(el) {
+    if (needLogin()) return; const u = el.dataset.uid, on = el.classList.contains("on"); el.disabled = true;
+    try { on ? await api.unfollow(u) : (await api.follow(u), api.outbox("follow", { to: u }));
+      on ? MYF.delete(u) : MYF.add(u);
+      $$(`[data-act=follow][data-uid="${u}"]`).forEach(b => { b.classList.toggle("on", !on); b.textContent = T(b.classList.contains("cb") ? (on ? "+ ተከተል" : "✓ እየተከተሉ") : (on ? "ተከተል" : "እየተከተሉ ነው")); });
+      const st = $(`[data-dir=followers][data-uid="${u}"] #fcount`); if (st) st.textContent = num(Number(st.textContent.replace(/,/g, "")) + (on ? -1 : 1));
+    } catch (x) { toast(errMsg(x), 1); } el.disabled = false;
+  },
+  async flist(el) {
+    const dir = el.dataset.dir, list = await api.followList(el.dataset.uid, dir), mine = new Set(ME ? await api.myFollowing() : []);
+    sheet(`<h3>${dir === "followers" ? "ተከታዮች" : "የሚከተላቸው"}</h3><p class="subt">${list.length} ሰዎች</p><div class="ulist">${list.length ? list.map(u => `<div class="urow"><a href="#/u/${u.uid}">${av(u)}</a><a class="mid" href="#/u/${u.uid}"><b><bdi class="nt">${esc(u.name)}</bdi> ${vb(u)}</b><span>@${esc(u.handle)}</span></a>${ME ? fbtn(u.uid, mine.has(u.uid)) : ""}</div>`).join("") : EMPTY("ገና ማንም የለም", "", "users")}</div>`);
+  },
+  async buy(el) { if (needLogin()) return; const b = await api.book(el.dataset.id); if (b) buySheet(b); },
+  async read(el) {
+    el.disabled = true; const t = el.innerHTML; el.textContent = "እየተከፈተ ነው…";
+    try { const b = await api.book(el.dataset.id); pdfSheet(await api.pdf(b.id), b.title); }
+    catch (x) { toast("PDFውን መክፈት አልተቻለም — " + errMsg(x), 1); }
+    el.disabled = false; el.innerHTML = t;
+  },
+  async copy(el) { const v = el.dataset.v;
+    try { await navigator.clipboard.writeText(v); } catch (e) { const ta = document.createElement("textarea"); ta.value = v; document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove(); }
+    toast("✓ ኮፒ ተደርጓል"); },
+  async delbook(el) { if (!confirm(T("ይህን መጽሐፍ በእርግጥ ልሰርዘው?"))) return; try { await api.delBook(el.dataset.id); toast("ተሰርዟል"); route(); } catch (x) { toast(errMsg(x), 1); } }
+};
+document.addEventListener("click", e => {
+  const el = e.target.closest("[data-act]"); if (!el) return;
+  const f = ACT[el.dataset.act]; if (!f) return;
+  const href = el.getAttribute("href");
+  if (el.tagName === "A" && href && !href.startsWith("javascript")) return;
+  e.preventDefault(); f(el, e);
+});
+document.addEventListener("change", e => {
+  if (!e.target.matches("input[data-pdf]")) return;
+  const input = e.target, box = input.closest("label").querySelector(".mbox"), f = input.files[0];
+  if (!f) { box.innerHTML = ""; return; }
+  const p = Math.min(100, f.size / MAX * 100), bad = checkPdf(f);
+  box.innerHTML = `<div class="meter ${bad ? "over" : ""}"><i style="width:${p}%"></i></div><div class="mtext" style="color:${bad ? "var(--red)" : "var(--brand)"}">${bad ? "✕ " + esc(bad) : "✓ " + mb(f.size) + " / " + MAXMB + " MB — ተቀባይነት አለው"}</div>`;
+});
+window.addEventListener("hashchange", () => { closeSheet(); route(); });
+$("#topSearch").onsubmit = e => { e.preventDefault(); location.hash = "#/search/" + encodeURIComponent(e.target.q.value.trim()); };
+
+window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); window.__bip = e; });
+if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
+(async () => {
+  try { api = await startAPI(typeof COVERS === "undefined" ? {} : COVERS); }
+  catch (e) { console.error(e); view.innerHTML = `<div class="wrap page">${EMPTY("ከሰርቨሩ ጋር መገናኘት አልተቻለም", "<p>ኢንተርኔትዎን ይፈትሹና ገጹን ያድሱ</p>", "x")}</div>`; return; }
+  [SET, NOTES] = await Promise.all([api.settings().catch(() => SET), api.notices().catch(() => [])]);
+  SET = { ...DEFAULTS, ...SET };
+  $("#footTg").innerHTML = SET.telegram ? `<a href="https://t.me/${esc(SET.telegram)}" target="_blank" style="display:inline-flex;gap:6px;align-items:center;font-weight:700;color:var(--ink)">${I("tg", 16)} @${esc(SET.telegram)}</a>` : "";
+  let first = true;
+  api.onAuth(async u => {
+    ME = u; ADM = u ? await api.isAdmin().catch(() => false) : false;
+    if (u) UC[u.uid] = Promise.resolve(u);
+    renderTop();
+    if (first) { first = false; } route();
+  });
+  renderTop();
+})();
+
+</script>
+</body>
+</html>
