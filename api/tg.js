@@ -4,9 +4,12 @@
 //   • POST (ከድረ-ገጹ)             → tgOutbox ውስጥ ያሉትን ማሳወቂያዎች ይልካል
 //   • GET  (Vercel Cron / ፍተሻ)    → የቀሩ ካሉ ይልካል፣ ሁኔታውን ይመልሳል
 // Environment Variable፦ FIREBASE_DB_SECRET (Firebase → Project settings → Service accounts → Database secrets)
-// Bot Tokenኑ ከOwner Panel → Telegram Bot ይቀመጣል (secrets/tg)።
+// Bot Tokenኑ፦ Vercel Environment Variable TG_TOKEN (ቅድሚያ) ወይም ከOwner Panel → Telegram Bot (secrets/tg)።
+// Webhook-ኑን ሰርቨሩ ራሱ ያዘጋጃል — የOwner ስልክ ኢንተርኔት Telegramን ቢዘጋም ይሰራል።
 const DB = "https://book-store-a705b-default-rtdb.firebaseio.com";
-const SECRET = process.env.FIREBASE_DB_SECRET || "";
+const SECRET = (process.env.FIREBASE_DB_SECRET || "").trim();
+const ENV_TOKEN = (process.env.TG_TOKEN || "").trim().replace(/^bot/i, "");
+const crypto = require("crypto");
 
 const url = (p, q = "") => `${DB}/${p}.json?auth=${encodeURIComponent(SECRET)}${q}`;
 async function get(p, q) { const r = await fetch(url(p, q)); if (!r.ok) throw new Error("db " + r.status); return r.json(); }
@@ -48,6 +51,15 @@ function ctx(token, set) {
 }
 
 async function event(it, T) {
+  if (it.kind === "msg" || it.kind === "bcast") {
+    // ከOwner Panel የሚላኩ መልዕክቶች — አድሚን ብቻ
+    if (!it.by || (await get("admins/" + it.by).catch(() => null)) !== true) return;
+    const text = String(it.text || "").slice(0, 3900); if (!text) return;
+    if (it.kind === "bcast") { const all = (await get("tgUsers").catch(() => null)) || {}; for (const c of Object.values(all)) if (c && c.chat) await T.send(c.chat, text, T.link("")); return; }
+    if (it.to === "owners") return T.owner(text, it.photo || null);
+    if (it.chat) await T.send(String(it.chat), text, it.kb || null);
+    return;
+  }
   const who = await get("users/" + it.by).catch(() => null), name = (who && who.name) || "—";
   if (it.kind === "signup") { const p = await get("private/" + it.by).catch(() => null); await T.owner(`👤 አዲስ ተጠቃሚ ተመዘገበ\n${name}${p && p.login ? " · " + p.login : ""}`); }
   else if (it.kind === "kyc") { const v = await get("verifications/" + it.by); if (v) await T.owner(`🪪 አዲስ የሻጭ ማረጋገጫ ጥያቄ\n👤 ${v.fullName}\n📞 ${v.phone}${v.telegram ? "\n✈️ @" + v.telegram : ""}\n\n→ Owner Panel → የሻጭ ማረጋገጫ`, v.idPhoto || null); }
@@ -94,12 +106,23 @@ async function update(u, T) {
   } else await T.send(chat, "🔔 ይህ ቦት ማሳወቂያ ብቻ ነው የሚልከው። / This bot only sends notifications.");
 }
 
+async function ensureHook(token, sec, set, req, force) {
+  const site = /^https:/.test(set.siteUrl || "") ? String(set.siteUrl).replace(/\/+$/, "") : "https://" + (req.headers["x-forwarded-host"] || req.headers.host);
+  const want = site + "/api/tg";
+  if (!force && sec.tgHook && sec.tgHookUrl === want && sec.tgHookTok === token.slice(-8)) return "";
+  const h = sec.tgHook || crypto.randomBytes(24).toString("hex");
+  await put("secrets/tgHook", h);
+  await tg(token, "setWebhook", { url: want, secret_token: h, allowed_updates: ["message"], drop_pending_updates: false });
+  await put("secrets/tgHookUrl", want); await put("secrets/tgHookTok", token.slice(-8));
+  sec.tgHook = h; return "";
+}
+
 module.exports = async (req, res) => {
   res.setHeader("Cache-Control", "no-store");
   if (!SECRET) return res.status(200).json({ ok: false, server: true, db: false, error: "FIREBASE_DB_SECRET የለም" });
   let sec;
   try { sec = (await get("secrets")) || {}; } catch (e) { return res.status(200).json({ ok: false, server: true, db: false, error: "Database secret ትክክል አይደለም" }); }
-  const token = sec.tg && sec.tg.token;
+  const token = ENV_TOKEN || (sec.tg && sec.tg.token);
   if (!token) return res.status(200).json({ ok: false, server: true, db: true, token: false });
   const set = (await get("settings").catch(() => null)) || {};
   const T = ctx(token, set);
@@ -112,6 +135,16 @@ module.exports = async (req, res) => {
     try { await flush(T); } catch (e) {}
     return res.status(200).json({ ok: true });
   }
+  // GET (ፍተሻ/Cron) ወይም POST (ከድረ-ገጹ)
+  let bot = (sec.tg && sec.tg.username) || "", hookErr = "";
+  if (req.method === "GET") {
+    try {
+      const me = await tg(token, "getMe"); bot = me.username;
+      if (!sec.tg || sec.tg.username !== bot) await put("secrets/tg/username", bot);
+      if (set.tgBot !== bot) await put("settings/tgBot", bot);
+      await ensureHook(token, sec, set, req, req.query && req.query.setup === "1");
+    } catch (e) { hookErr = "Telegram: " + (e.message || e); }
+  }
   let sent = 0; try { sent = await flush(T); } catch (e) {}
-  return res.status(200).json({ ok: true, server: true, db: true, token: true, hook: !!sec.tgHook, sent });
+  return res.status(200).json({ ok: !hookErr, server: true, db: true, token: true, env: !!ENV_TOKEN, bot, hook: !!sec.tgHook, hookErr, error: hookErr || undefined, sent });
 };
