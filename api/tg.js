@@ -8,7 +8,7 @@
 // Webhook-ኑን ሰርቨሩ ራሱ ያዘጋጃል — የOwner ስልክ ኢንተርኔት Telegramን ቢዘጋም ይሰራል።
 const DB = "https://book-store-a705b-default-rtdb.firebaseio.com";
 const SECRET = (process.env.FIREBASE_DB_SECRET || "").trim();
-const ENV_TOKEN = (process.env.TG_TOKEN || "").trim().replace(/^bot/i, "");
+const ENV_TOKEN = (process.env.TG_TOKEN || "").replace(/[\s"'`]/g, "").replace(/^TG_TOKEN=/i, "").replace(/^bot/i, "");
 const crypto = require("crypto");
 
 const url = (p, q = "") => `${DB}/${p}.json?auth=${encodeURIComponent(SECRET)}${q}`;
@@ -27,10 +27,13 @@ const num = n => Number(n || 0).toLocaleString("en-US");
 const birr = n => Number(n) > 0 ? num(n) + " ብር" : "ነጻ";
 
 async function tg(token, method, params = {}) {
-  const fd = new FormData();
-  for (const k in params) { const v = params[k]; if (v instanceof Blob) fd.append(k, v, "photo.jpg"); else fd.append(k, typeof v === "object" ? JSON.stringify(v) : String(v)); }
-  const r = await fetch(`https://api.telegram.org/bot${token}/${method}`, { method: "POST", body: fd });
-  const d = await r.json().catch(() => ({})); if (!d.ok) { const e = new Error(d.description || "Telegram error"); e.code = d.error_code; throw e; } return d.result;
+  // ፎቶ ሲኖር ብቻ FormData፣ ያለበለዚያ JSON (ባዶ FormData Telegram አይቀበልም)
+  const hasBlob = Object.values(params).some(v => v instanceof Blob);
+  let opt;
+  if (hasBlob) { const fd = new FormData(); for (const k in params) { const v = params[k]; if (v == null) continue; if (v instanceof Blob) fd.append(k, v, "photo.jpg"); else fd.append(k, typeof v === "object" ? JSON.stringify(v) : String(v)); } opt = { method: "POST", body: fd }; }
+  else opt = { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(params) };
+  const r = await fetch(`https://api.telegram.org/bot${token}/${method}`, opt);
+  const d = await r.json().catch(() => ({})); if (!d.ok) { const e = new Error(d.description || ("HTTP " + r.status)); e.code = d.error_code || r.status; throw e; } return d.result;
 }
 const dataBlob = s => { const m = /^data:([^;]+);base64,(.+)$/.exec(String(s || "")); return m ? new Blob([Buffer.from(m[2], "base64")], { type: m[1] }) : null; };
 
