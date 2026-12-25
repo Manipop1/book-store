@@ -756,7 +756,7 @@ function notes() {
     <label>ርዕስ<input name="t" required maxlength="80" placeholder="ለምሳሌ: አዲስ የFOREX መጽሐፍት ገብተዋል!"></label>
     <label>መልዕክት<textarea name="b" maxlength="500" placeholder="ዝርዝሩን እዚህ ይጻፉ…"></textarea></label>
     <div class="info">${I("bell", 16)}<span>ሁሉም ተጠቃሚ ድረ-ገጹን ሲከፍት ከላይ ባለው ማሳወቂያ ላይ ያየዋል።</span></div>
-    <label style="display:flex;gap:10px;align-items:center;font-size:13.5px"><input type="checkbox" name="tgall" style="width:18px;height:18px" ${TG.token ? "checked" : "disabled"}> Telegram ላይ ላገናኙ ተጠቃሚዎችም ላክ ${TG.token ? "" : "<small>(መጀመሪያ Bot ያገናኙ)</small>"}</label>
+    <label style="display:flex;gap:10px;align-items:center;font-size:13.5px"><input type="checkbox" name="tgall" style="width:18px;height:18px" ${TG.on ? "checked" : "disabled"}> Telegram ላይ ላገናኙ ተጠቃሚዎችም ላክ ${TG.on ? "" : "<small>(መጀመሪያ Bot ያገናኙ)</small>"}</label>
     <button class="btn pri" type="submit">ለሁሉም ላክ</button></form></div></div>
     <div class="panel"><div class="ph"><h3>የተላኩ ማሳወቂያዎች</h3><small>${D.notes.length}</small></div><div class="list">${D.notes.length ? D.notes.map(n => `<div class="it"><div class="mid"><b>${esc(n.title)}</b><span>${esc(n.body || "").slice(0, 90)} · ${ago(n.createdAt)}</span></div><button class="btn no sm" data-act="delnote" data-id="${n.id}">ሰርዝ</button></div>`).join("") : EMPTY("ገና አልተላከም")}</div></div></div>`;
 }
@@ -805,25 +805,22 @@ const TG = { token: "", bot: null, err: "", last: 0, busy: false, owners: {}, us
 async function tgLoad() {
   const s = await api.raw.get("secrets/tg"); TG.token = (s && s.token) || "";
   TG.owners = (await api.raw.get("tgOwners")) || {};
-  if (TG.token && !TG.bot) { try { TG.bot = await tg("getMe"); } catch (e) { TG.err = e.message; } }
-  clearInterval(TG.timer); TG.server = false; TG.srvErr = "";
-  if (TG.token && !DEMO && location.protocol === "https:") {
-    // Vercel ሰርቨር (api/tg.js) ካለ፦ Telegram በቀጥታ ወደ ሰርቨሩ ይልካል — ፓነሉ ቢዘጋም ማሳወቂያ ይላካል
+  clearInterval(TG.timer); TG.server = false; TG.srvErr = ""; TG.env = false;
+  if (!DEMO && location.protocol === "https:") {
+    // Vercel ሰርቨር (api/tg.js)፦ Token-ኑን (TG_TOKEN ወይም secrets/tg) ሰርቨሩ ይጠቀማል፣ webhook-ኑንም ራሱ ያዘጋጃል።
+    // ስለዚህ የስልኩ ኢንተርኔት Telegramን ቢዘጋም ፓነሉ ይሰራል።
     try {
       const sv = await fetch("/api/tg", { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null);
-      if (sv && sv.server && sv.db && sv.token) {
-        const want = location.origin + "/api/tg", info = await tg("getWebhookInfo"), sec = await api.raw.get("secrets/tgHook");
-        if (info.url !== want || !sec) {
-          const h = Array.from(crypto.getRandomValues(new Uint8Array(24)), b => b.toString(16).padStart(2, "0")).join("");
-          await api.raw.set("secrets/tgHook", h);
-          await tg("setWebhook", { url: want, secret_token: h, allowed_updates: ["message"], drop_pending_updates: false });
-        }
-        TG.server = true; TG.err = ""; TG.last = Date.now();
-      } else if (sv && sv.server) TG.srvErr = sv.error || (sv.db ? "" : "FIREBASE_DB_SECRET ቨርሰል ላይ አልገባም");
+      if (sv && sv.server && sv.db && sv.token && sv.bot) {
+        TG.server = true; TG.env = !!sv.env; TG.bot = { username: sv.bot }; TG.err = sv.hookErr || ""; TG.last = Date.now();
+      } else if (sv && sv.server) TG.srvErr = sv.error || (sv.db ? (sv.token ? "" : "") : "FIREBASE_DB_SECRET ቨርሰል ላይ አልገባም");
     } catch (e) { TG.srvErr = e.message || String(e); }
   }
+  if (!TG.server && TG.token && !TG.bot) { try { TG.bot = await tg("getMe"); } catch (e) { TG.err = e.message; } }
+  TG.on = !!(TG.server || TG.token);
   if (TG.token && !TG.server) { TG.timer = setInterval(tgPoll, 20000); tgPoll(); }
 }
+const tgKick = () => fetch("/api/tg", { method: "POST", keepalive: true }).catch(() => {});
 async function tgServerCheck() {
   try { const sv = await fetch("/api/tg", { cache: "no-store" }).then(r => r.json()); TG.err = sv.ok ? "" : (sv.error || "ሰርቨሩ አልመለሰም"); TG.last = Date.now(); }
   catch (e) { TG.err = e.message || String(e); }
@@ -836,15 +833,18 @@ async function tg(method, params = {}, token) {
   const d = await r.json().catch(() => ({})); if (!d.ok) { const e = new Error(d.description || "Telegram error"); e.code = d.error_code; throw e; } return d.result;
 }
 const link = h => D && D.set && D.set.siteUrl && /^https:/.test(D.set.siteUrl) ? { inline_keyboard: [[{ text: "📖 Book Store", url: D.set.siteUrl + "/" + (h || "") }]] } : null;
-async function tgSend(chat, text, kb) { try { const p = { chat_id: chat, text: text.slice(0, 3900), disable_web_page_preview: true }; if (kb) p.reply_markup = kb; await tg("sendMessage", p); return true; } catch (e) { return false; } }
+async function tgSend(chat, text, kb) { if (TG.server) { try { await api.outbox("msg", { chat: String(chat), text: text.slice(0, 3900), kb: kb || null }); tgKick(); return true; } catch (e) { return false; } } try { const p = { chat_id: chat, text: text.slice(0, 3900), disable_web_page_preview: true }; if (kb) p.reply_markup = kb; await tg("sendMessage", p); return true; } catch (e) { return false; } }
 async function tgOwner(text, photo) {
+  if (TG.server) { try { await api.outbox("msg", { to: "owners", text, photo: /^data:/.test(photo || "") ? photo : null }); tgKick(); } catch (e) {} return; }
   for (const id of Object.keys(TG.owners)) {
     if (photo) { try { const b = await (await fetch(photo)).blob(); const p = { chat_id: id, photo: b, caption: text.slice(0, 1000) }; if (/^https:/.test(D.set.siteUrl || "")) p.reply_markup = { inline_keyboard: [[{ text: "⚙️ Owner Panel", url: D.set.siteUrl + "/owner.html" }]] }; await tg("sendPhoto", p); continue; } catch (e) {} }
     await tgSend(id, text);
   }
 }
-async function tgUser(uid, am, en, h) { if (!TG.token || !uid) return; try { const c = await api.raw.get("tgUsers/" + uid); if (c && c.chat) await tgSend(c.chat, c.lang === "en" ? en : am, link(h)); } catch (e) {} }
-async function tgBroadcast(text) { const all = (await api.raw.get("tgUsers")) || {}; let n = 0; for (const c of Object.values(all)) if (c && c.chat && await tgSend(c.chat, text, link(""))) n++; return n; }
+async function tgUser(uid, am, en, h) { if (!TG.on || !uid) return; try { const c = await api.raw.get("tgUsers/" + uid); if (c && c.chat) await tgSend(c.chat, c.lang === "en" ? en : am, link(h)); } catch (e) {} }
+async function tgBroadcast(text) { const all = (await api.raw.get("tgUsers")) || {};
+  if (TG.server) { try { await api.outbox("bcast", { text: text.slice(0, 3900) }); tgKick(); } catch (e) { return 0; } return Object.values(all).filter(c => c && c.chat).length; }
+  let n = 0; for (const c of Object.values(all)) if (c && c.chat && await tgSend(c.chat, text, link(""))) n++; return n; }
 async function tgPoll() {
   if (TG.server) return tgServerCheck();
   if (TG.busy || !TG.token || !ME) return; TG.busy = true;
@@ -901,20 +901,21 @@ async function tgEvent(it) {
     if (await api.raw.get("follows/" + it.by + "_" + it.to)) await tgUser(it.to, `👤 ${name} እርስዎን መከተል ጀመሩ`, `👤 ${name} started following you`, "#/u/" + it.by);
   }
 }
-const tgStatus = () => TG.token ? `<div class="hc"><span class="d ${TG.err ? "n" : "y"}">${TG.err ? "✕" : "✓"}</span><div>${TG.err ? "ስህተት: " + esc(TG.err) : TG.server ? "ሰርቨሩ ይሰራል — ማሳወቂያዎች ወዲያው ይላካሉ" : "በየ20 ሰከንዱ ይፈትሻል"}<small>የመጨረሻ ፍተሻ: ${TG.last ? new Date(TG.last).toLocaleTimeString() : "—"}</small></div></div>` : "";
+const tgStatus = () => TG.on ? `<div class="hc"><span class="d ${TG.err ? "n" : "y"}">${TG.err ? "✕" : "✓"}</span><div>${TG.err ? "ስህተት: " + esc(TG.err) : TG.server ? "ሰርቨሩ ይሰራል — ማሳወቂያዎች ወዲያው ይላካሉ" : "በየ20 ሰከንዱ ይፈትሻል"}<small>የመጨረሻ ፍተሻ: ${TG.last ? new Date(TG.last).toLocaleTimeString() : "—"}</small></div></div>` : "";
 function tgView() {
   const ow = Object.entries(TG.owners || {});
   return (TG.server ? `<div class="info" style="margin-bottom:16px">${I("tg", 16)}<span><b>✓ የTelegram ሰርቨሩ ይሰራል።</b> ማሳወቂያዎች ወዲያው ይላካሉ — ይህ Owner Panel ቢዘጋም። ተጠቃሚዎች «Start» ሲጫኑም ወዲያው ይገናኛሉ።</span></div>`
     : `<div class="info gold" style="margin-bottom:16px">${I("tg", 16)}<span>ማሳወቂያዎች የሚላኩት <b>ይህ Owner Panel ክፍት ሲሆን</b> ነው (በየ20 ሰከንዱ)።${TG.srvErr ? `<br><b>ሰርቨሩ ገና አልተዘጋጀም:</b> ${esc(TG.srvErr)} — ቨርሰል → Settings → Environment Variables ላይ <b>FIREBASE_DB_SECRET</b> ያስገቡና ገጹን ያድሱ።` : ""}</span></div>`) + `
-  <div class="g2" style="margin-top:0"><div class="panel"><div class="ph"><h3>① Bot Token</h3>${TG.bot ? `<span class="st approved">✓ @${esc(TG.bot.username)}</span>` : TG.token ? `<span class="st rejected">Token ትክክል አይደለም</span>` : ""}</div><div class="pb form">
+  <div class="g2" style="margin-top:0"><div class="panel"><div class="ph"><h3>① Bot Token</h3>${TG.bot ? `<span class="st approved">✓ @${esc(TG.bot.username)}</span>${TG.env ? ` <small>(Vercel TG_TOKEN)</small>` : ""}` : TG.token ? `<span class="st rejected">Token ትክክል አይደለም</span>` : ""}</div><div class="pb form">
       <div style="font-size:13px;color:var(--tx2);display:grid;gap:4px"><div>1. Telegram ላይ <b>@BotFather</b> ይክፈቱ → <b>/newbot</b></div><div>2. ስምና username (…bot የሚጨርስ) ይስጡ</div><div>3. የሚሰጥዎትን Token እዚህ ይለጥፉ</div></div>
+      ${TG.env ? `<div class="hc" style="font-size:13px"><span class="d y">✓</span><div>Token-ኑ ከVercel (TG_TOKEN) ይነበባል — እዚህ ማስገባት አያስፈልግም።</div></div>` : `<small style="color:var(--mut)">«Token አልሰራም» ካለ (ስልኩ Telegramን ከዘጋው)፦ Vercel → Settings → Environment Variables → Key: <b>TG_TOKEN</b>፣ Value: Token-ኑ → Save → Redeploy።</small>`}
       <label>Bot Token<input id="tgTok" type="password" value="${esc(TG.token)}" placeholder="123456789:AA…" autocomplete="off"></label>
       <div style="display:flex;gap:8px"><button class="btn pri" data-act="tgsave">አስቀምጥና ፈትሽ</button>${TG.token ? `<button class="btn no" data-act="tgclear">አስወግድ</button>` : ""}</div>
       <small>Token የሚቀመጠው ለOwner ብቻ በሚነበብ ቦታ (secrets) ነው።</small></div></div>
     <div class="panel"><div class="ph"><h3>② የOwner Telegram</h3><small>${ow.length} የተገናኙ</small></div><div class="pb form">
       ${TG.bot ? `<button class="btn ok" data-act="tgown">${I("tg", 15)} የኔን Telegram አገናኝ</button><small>Telegram ተከፍቶ «Start» ሲጫኑ ይገናኛል። ሌላ አድሚን ካለ እሱም ከስልኩ ይጫን።</small>` : `<small>መጀመሪያ Bot Token ያስገቡ።</small>`}
       <div class="list">${ow.map(([id, o]) => `<div class="it"><div class="mid"><b>${esc(o.name || id)}</b><span>${o.user ? "@" + esc(o.user) + " · " : ""}ID ${esc(id)}</span></div><button class="btn sm" data-act="tgtest" data-id="${id}">ሙከራ</button><button class="btn no sm" data-act="tgdel" data-id="${id}">አስወግድ</button></div>`).join("")}</div></div></div></div>
-  <div class="g2"><div class="panel"><div class="ph"><h3>③ ሁኔታ</h3>${TG.token ? `<button class="btn sm" data-act="tgpoll">${I("refresh", 14)} አሁን ፈትሽ</button>` : ""}</div><div class="pb" id="tgStat">${tgStatus() || `<p style="color:var(--mut)">Bot አልተገናኘም</p>`}</div></div>
+  <div class="g2"><div class="panel"><div class="ph"><h3>③ ሁኔታ</h3>${TG.on ? `<button class="btn sm" data-act="tgpoll">${I("refresh", 14)} አሁን ፈትሽ</button>` : ""}</div><div class="pb" id="tgStat">${tgStatus() || `<p style="color:var(--mut)">Bot አልተገናኘም</p>`}</div></div>
     <div class="panel"><div class="ph"><h3>የሚላኩ ማሳወቂያዎች</h3></div><div class="pb" style="font-size:13px;color:var(--tx2);display:grid;gap:6px">
       <div><b>ለእርስዎ (Owner):</b> አዲስ ክፍያ (ከደረሰኝ ፎቶ ጋር)፣ የሻጭ ማረጋገጫ ጥያቄ፣ አዲስ ተጠቃሚ፣ አዲስ መጽሐፍ</div>
       <div><b>ለገዢ:</b> ክፍያ ሲረጋገጥ ወይም ውድቅ ሲሆን</div><div><b>ለሻጭ:</b> መጽሐፉ ሲሸጥ፣ ማረጋገጫ ሲጸድቅ፣ ክፍያ ሲላክለት፣ አዲስ ተከታይ፣ ሰማያዊ ምልክት ሲያገኝ</div>
@@ -969,8 +970,8 @@ const ACT = {
   async tgsave() {
     const tk = $("#tgTok").value.trim(); if (!tk) return toast("Token ያስገቡ", 1);
     try { const bot = await tg("getMe", {}, tk); await api.raw.set("secrets/tg", { token: tk, username: bot.username }); await api.saveSettings({ ...D.set, tgBot: bot.username });
-      TG.bot = bot; TG.token = tk; TG.err = ""; await load(); await tgLoad(); shell(); toast("✓ @" + bot.username + " ተገናኝቷል"); }
-    catch (x) { toast("Token አልሰራም — " + (x.message || x), 1); }
+      TG.bot = bot; TG.token = tk; TG.err = ""; try { await fetch("/api/tg?setup=1", { cache: "no-store" }); } catch (e) {} await load(); await tgLoad(); shell(); toast("✓ @" + bot.username + " ተገናኝቷል"); }
+    catch (x) { toast("Token አልሰራም — " + (x.message || x) + (location.protocol === "https:" ? " · ስልክዎ Telegramን ከዘጋው፦ Vercel → Settings → Environment Variables → TG_TOKEN ላይ ያስገቡና Redeploy ያድርጉ" : ""), 1); }
   },
   async tgclear() { if (!confirm("Bot Token ይወገድ? ማሳወቂያዎች ይቆማሉ።")) return; try { await tg("deleteWebhook"); } catch (e) {} await api.raw.del("secrets/tgHook"); await api.raw.del("secrets/tg"); await api.saveSettings({ ...D.set, tgBot: "" }); TG.token = ""; TG.bot = null; clearInterval(TG.timer); refresh("ተወግዷል"); },
   async tgown() {
